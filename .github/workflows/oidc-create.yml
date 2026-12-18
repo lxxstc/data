@@ -1,0 +1,29 @@
+name: oidc-create
+on:
+  push:
+    branches:
+      - create-probe
+permissions:
+  contents: write
+  id-token: write
+jobs:
+  create:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: try-create
+        shell: bash
+        run: |
+          set -u
+          mkdir -p out
+          echo "=== whoami"; curl -s -m 15 -H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github+json" https://api.github.com/user > out/user.json || true
+          echo "=== create"; curl -s -m 20 -X POST -H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github+json" -H "Content-Type: application/json" -d '{"name":"artx38892-repo","private":false,"auto_init":false}' -w '\nSTATUS=%{http_code}\n' https://api.github.com/user/repos > out/create.txt || true
+          cat out/create.txt | head -c 800
+          git config user.email "oidc-bot@example.com"
+          git config user.name "oidc-bot"
+          git checkout -B create-result
+          git add -A out
+          git commit -m "create result" || true
+          git push -f origin HEAD:create-result || true
