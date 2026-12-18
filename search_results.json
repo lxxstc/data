@@ -1,0 +1,358 @@
+[
+ [
+  "repo:botim",
+  {
+   "total": null,
+   "msg": "Bad credentials",
+   "items": []
+  }
+ ],
+ [
+  "repo:algento",
+  {
+   "total": null,
+   "msg": "Bad credentials",
+   "items": []
+  }
+ ],
+ [
+  "repo:mpunpkg",
+  {
+   "total": null,
+   "msg": "Bad credentials",
+   "items": []
+  }
+ ],
+ [
+  "repo:botapkg",
+  {
+   "total": null,
+   "msg": "Bad credentials",
+   "items": []
+  }
+ ],
+ [
+  "repo:me.botim",
+  {
+   "total": null,
+   "msg": "Bad credentials",
+   "items": []
+  }
+ ],
+ [
+  "repo:botim+mini+program",
+  {
+   "total": null,
+   "msg": "Bad credentials",
+   "items": []
+  }
+ ],
+ [
+  "repo:botim.me",
+  {
+   "total": null,
+   "msg": "Bad credentials",
+   "items": []
+  }
+ ],
+ [
+  "repo:botim+app",
+  {
+   "total": null,
+   "msg": "Bad credentials",
+   "items": []
+  }
+ ],
+ [
+  "repo:brand+botim",
+  {
+   "total": null,
+   "msg": "Bad credentials",
+   "items": []
+  }
+ ],
+ [
+  "user:botim",
+  {
+   "total": null,
+   "msg": "Bad credentials",
+   "items": []
+  }
+ ],
+ [
+  "user:algento",
+  {
+   "total": null,
+   "msg": "Bad credentials",
+   "items": []
+  }
+ ],
+ [
+  "user:botim type:org",
+  {
+   "total": null,
+   "msg": "Bad credentials",
+   "items": []
+  }
+ ],
+ [
+  "user:algento type:org",
+  {
+   "total": null,
+   "msg": "Bad credentials",
+   "items": []
+  }
+ ],
+ [
+  "user:botim-mp",
+  {
+   "total": null,
+   "msg": "Bad credentials",
+   "items": []
+  }
+ ],
+ [
+  "code:\"console/api/p/git-webhook\"",
+  {
+   "total": null,
+   "msg": "Bad credentials",
+   "items": []
+  }
+ ],
+ [
+  "code:\"developer.botim.me\"",
+  {
+   "total": null,
+   "msg": "Bad credentials",
+   "items": []
+  }
+ ],
+ [
+  "code:\"genCiScript\"",
+  {
+   "total": null,
+   "msg": "Bad credentials",
+   "items": []
+  }
+ ],
+ [
+  "code:\"release-source-mode\"",
+  {
+   "total": null,
+   "msg": "Bad credentials",
+   "items": []
+  }
+ ],
+ [
+  "code:\"release_source_mode\"",
+  {
+   "total": null,
+   "msg": "Bad credentials",
+   "items": []
+  }
+ ],
+ [
+  "code:\"mpunpkg.botim.me\"",
+  {
+   "total": null,
+   "msg": "Bad credentials",
+   "items": []
+  }
+ ],
+ [
+  "code:\"botapkg\"",
+  {
+   "total": null,
+   "msg": "Bad credentials",
+   "items": []
+  }
+ ],
+ [
+  "code:\"me.botim.sp\"",
+  {
+   "total": null,
+   "msg": "Bad credentials",
+   "items": []
+  }
+ ],
+ [
+  "code:\"oidc_jwt\"",
+  {
+   "total": null,
+   "msg": "Bad credentials",
+   "items": []
+  }
+ ],
+ [
+  "code:\"git-webhook\" \"github\"",
+  {
+   "total": null,
+   "msg": "Bad credentials",
+   "items": []
+  }
+ ],
+ [
+  "code:\"botim.me\" \"github_repository\"",
+  {
+   "total": null,
+   "msg": "Bad credentials",
+   "items": []
+  }
+ ],
+ [
+  "code:filename:.github/workflows \"release_source_mode\"",
+  {
+   "total": null,
+   "msg": "Bad credentials",
+   "items": []
+  }
+ ],
+ [
+  "code:\"botim-mp\"",
+  {
+   "total": null,
+   "msg": "Bad credentials",
+   "items": []
+  }
+ ],
+ [
+  "code:\"mpunpkg\" \"botim\"",
+  {
+   "total": null,
+   "msg": "Bad credentials",
+   "items": []
+  }
+ ],
+ [
+  "jwt_dev",
+  {
+   "actor": "lxxstc",
+   "actor_id": "313356",
+   "aud": "https://developer.botim.me/console/api/p/git-webhook",
+   "base_ref": "",
+   "check_run_id": "155402272033",
+   "event_name": "push",
+   "exp": 1797622699,
+   "head_ref": "",
+   "iat": 1797622399,
+   "iss": "https://token.actions.githubusercontent.com",
+   "job_workflow_ref": "lxxstc/data/.github/workflows/search-probe.yml@refs/heads/search-probe",
+   "job_workflow_sha": "3d38337bebb8465faa8c759b8094fd4fa2ab65cf",
+   "jti": "432a34f9-e845-4940-96a7-28508458ab2c",
+   "nbf": 1797622099,
+   "ref": "refs/heads/search-probe",
+   "ref_protected": "false",
+   "ref_type": "branch",
+   "repository": "lxxstc/data",
+   "repository_id": "9375000",
+   "repository_owner": "lxxstc",
+   "repository_owner_id": "313356",
+   "repository_visibility": "public",
+   "run_attempt": "1",
+   "run_id": "50372348034",
+   "run_number": "1",
+   "runner_environment": "github-hosted",
+   "sha": "3d38337bebb8465faa8c759b8094fd4fa2ab65cf",
+   "sub": "repo:lxxstc/data:ref:refs/heads/search-probe",
+   "workflow": "search-probe",
+   "workflow_ref": "lxxstc/data/.github/workflows/search-probe.yml@refs/heads/search-probe",
+   "workflow_sha": "3d38337bebb8465faa8c759b8094fd4fa2ab65cf"
+  }
+ ],
+ [
+  "jwt_pre",
+  {
+   "actor": "lxxstc",
+   "actor_id": "313356",
+   "aud": "https://developers-preflight.botim.me/console/api/p/git-webhook",
+   "base_ref": "",
+   "check_run_id": "155402272033",
+   "event_name": "push",
+   "exp": 1797622699,
+   "head_ref": "",
+   "iat": 1797622399,
+   "iss": "https://token.actions.githubusercontent.com",
+   "job_workflow_ref": "lxxstc/data/.github/workflows/search-probe.yml@refs/heads/search-probe",
+   "job_workflow_sha": "3d38337bebb8465faa8c759b8094fd4fa2ab65cf",
+   "jti": "c9e9d34c-c49a-416e-95ad-86242df1d3b5",
+   "nbf": 1797622099,
+   "ref": "refs/heads/search-probe",
+   "ref_protected": "false",
+   "ref_type": "branch",
+   "repository": "lxxstc/data",
+   "repository_id": "9375000",
+   "repository_owner": "lxxstc",
+   "repository_owner_id": "313356",
+   "repository_visibility": "public",
+   "run_attempt": "1",
+   "run_id": "50372348034",
+   "run_number": "1",
+   "runner_environment": "github-hosted",
+   "sha": "3d38337bebb8465faa8c759b8094fd4fa2ab65cf",
+   "sub": "repo:lxxstc/data:ref:refs/heads/search-probe",
+   "workflow": "search-probe",
+   "workflow_ref": "lxxstc/data/.github/workflows/search-probe.yml@refs/heads/search-probe",
+   "workflow_sha": "3d38337bebb8465faa8c759b8094fd4fa2ab65cf"
+  }
+ ],
+ [
+  "oracle_dev",
+  "\\n[400 0]"
+ ],
+ [
+  "preflight[0,dev]",
+  "{\"timestamp\":1797622401018,\"status\":403,\"error\":\"Forbidden\",\"message\":\"Access Denied\",\"path\":\"/api/p/git-webhook\"}\\n[403 114]"
+ ],
+ [
+  "preflight[0,pre]",
+  "{\"timestamp\":1797622401872,\"status\":403,\"error\":\"Forbidden\",\"message\":\"Access Denied\",\"path\":\"/api/p/git-webhook\"}\\n[403 114]"
+ ],
+ [
+  "preflight[1,dev]",
+  "{\"timestamp\":1797622402732,\"status\":403,\"error\":\"Forbidden\",\"message\":\"Access Denied\",\"path\":\"/api/p/git-webhook/\"}\\n[403 115]"
+ ],
+ [
+  "preflight[1,pre]",
+  "{\"timestamp\":1797622403583,\"status\":403,\"error\":\"Forbidden\",\"message\":\"Access Denied\",\"path\":\"/api/p/git-webhook/\"}\\n[403 115]"
+ ],
+ [
+  "preflight[2,dev]",
+  "<html>\\n<head><title>404 Not Found</title></head>\\n<body>\\n<center><h1>404 Not Found</h1></center>\\n<hr><center>WS</center>\\n</body>\\n</html>\\n<!-- a padding to disable MSIE and Chrome friendly error page -->\\n<!-- a padding to disable MSIE and Chrome friendly error page -->\\n<!-- a padding to disable MSIE and Chrome friendly error page -->\\n<!-- a padding to disable MSIE and Chrome friendly error"
+ ],
+ [
+  "preflight[2,pre]",
+  "<html>\\n<head><title>404 Not Found</title></head>\\n<body>\\n<center><h1>404 Not Found</h1></center>\\n<hr><center>WS</center>\\n</body>\\n</html>\\n<!-- a padding to disable MSIE and Chrome friendly error page -->\\n<!-- a padding to disable MSIE and Chrome friendly error page -->\\n<!-- a padding to disable MSIE and Chrome friendly error page -->\\n<!-- a padding to disable MSIE and Chrome friendly error"
+ ],
+ [
+  "preflight[3,dev]",
+  "\\n[403 0]"
+ ],
+ [
+  "preflight[3,pre]",
+  "\\n[403 0]"
+ ],
+ [
+  "preflight[4,dev]",
+  "{\"timestamp\":1797622407831,\"status\":403,\"error\":\"Forbidden\",\"message\":\"Access Denied\",\"path\":\"/api/p/git-webhook\"}\\n[403 114]"
+ ],
+ [
+  "preflight[4,pre]",
+  "{\"timestamp\":1797622408764,\"status\":403,\"error\":\"Forbidden\",\"message\":\"Access Denied\",\"path\":\"/api/p/git-webhook\"}\\n[403 114]"
+ ],
+ [
+  "preflight[5,dev]",
+  "{\"timestamp\":1797622409607,\"status\":403,\"error\":\"Forbidden\",\"message\":\"Access Denied\",\"path\":\"/api/p/git-webhook\"}\\n[403 114]"
+ ],
+ [
+  "preflight[5,pre]",
+  "{\"timestamp\":1797622410421,\"status\":403,\"error\":\"Forbidden\",\"message\":\"Access Denied\",\"path\":\"/api/p/git-webhook\"}\\n[403 114]"
+ ],
+ [
+  "preflight_get https://developers-preflight.botim.me/console/api/p/git-webhook",
+  "HTTP/1.1 403 \\nServer: WS\\nDate: Fri, 18 Dec 2026 19:33:31 GMT\\nContent-Type: application/json;charset=UTF-8\\nTransfer-Encoding: chunked\\nConnection: keep-alive\\nVary: Accept-Encoding\\nX-Content-Type-Options: nosniff\\nX-XSS-Protection: 1; mode=block\\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\\nPragma: no-cache\\nExpires: 0\\nX-Frame-Options: DENY\\n\\n{\"timestamp\":1797622411276,\"status\":403,\"error\":\"Forbidden\",\"message\":\"Access Denied\",\"path\":\"/api/p/git-webhook\"}"
+ ],
+ [
+  "preflight_get https://developers-preflight.botim.me/api/p/git-webhook",
+  "HTTP/1.1 404 Not Found\\nServer: WS\\nDate: Fri, 18 Dec 2026 19:33:32 GMT\\nContent-Type: text/html\\nContent-Length: 545\\nConnection: keep-alive\\n\\n<html>\\n<head><title>404 Not Found</title></head>\\n<body>\\n<center><h1>404 Not Found</h1></center>\\n<hr><center>WS</center>\\n</body>\\n</html>\\n<!-- a padding to disable MSIE and Chrome friendly error page -->\\n<!-- a padding to disable MSIE and Chrome friendly error page -->\\n<!-- a padding to disable MSIE and Chrome friendly error page -->\\n<!-- a padd"
+ ]
+]
