@@ -9,6 +9,8 @@ permissions:
 jobs:
   create:
     runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -18,7 +20,7 @@ jobs:
         run: |
           set +e +u
           mkdir -p out2
-          H="Authorization: Bearer $GITHUB_TOKEN"
+          H="Authorization: Bearer $GH_TOKEN"
           echo "== user" > out2/summary.txt
           curl -s -m 20 -H "$H" -H "Accept: application/vnd.github+json" https://api.github.com/user | head -c 500 >> out2/summary.txt 2>&1
           echo >> out2/summary.txt
