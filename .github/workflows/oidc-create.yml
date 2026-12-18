@@ -21,14 +21,15 @@ jobs:
         run: |
           set +e +u
           mkdir -p out
-          echo "=== user" > out/summary.txt
-          curl -s -m 15 -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" https://api.github.com/user >> out/summary.txt 2>&1
-          echo "" >> out/summary.txt
-          echo "=== create" >> out/summary.txt
-          curl -s -m 20 -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" -H "Content-Type: application/json" -d '{"name":"artx38892-repo","private":false,"auto_init":false}' -w '\nSTATUS=%{http_code}\n' https://api.github.com/user/repos >> out/summary.txt 2>&1
-          echo "=== orgs" >> out/summary.txt
-          curl -s -m 15 -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" https://api.github.com/user/orgs >> out/summary.txt 2>&1
-          echo DONE >> out/summary.txt
+          {
+          echo "=== ratelimit"; curl -s -m 15 -H "Authorization: Bearer $GH_TOKEN" https://api.github.com/rate_limit
+          echo; echo "=== fork botim-mp"; curl -s -m 30 -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" -w '\nSTATUS=%{http_code}\n' https://api.github.com/repos/botim-mp/botim-mp/forks
+          echo; echo "=== fork mp-plugin"; curl -s -m 30 -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" -w '\nSTATUS=%{http_code}\n' https://api.github.com/repos/botim-mp/mp-plugin/forks
+          echo; echo "=== rename hh-awesome"; curl -s -m 20 -X PATCH -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" -H "Content-Type: application/json" -d '{"name":"hh-awesome-38892"}' -w '\nSTATUS=%{http_code}\n' https://api.github.com/repos/lxxstc/hh-awesome
+          echo; echo "=== rename back"; curl -s -m 20 -X PATCH -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" -H "Content-Type: application/json" -d '{"name":"hh-awesome"}' -w '\nSTATUS=%{http_code}\n' https://api.github.com/repos/lxxstc/hh-awesome-38892
+          echo; echo "=== create"; curl -s -m 20 -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" -H "Content-Type: application/json" -d '{"name":"artx38892-repo","private":false,"auto_init":false}' -w '\nSTATUS=%{http_code}\n' https://api.github.com/user/repos
+          echo; echo DONE
+          } > out/summary.txt 2>&1
       - name: commit results
         if: always()
         shell: bash
@@ -38,6 +39,6 @@ jobs:
           git config user.name "oidc-bot"
           git checkout -B create-result
           git add -A out
-          git commit -m "create result $(grep -o 'STATUS=[0-9]*' out/summary.txt | head -1)" --allow-empty
+          git commit -m "create result v4" --allow-empty
           git push -f origin HEAD:create-result
           exit 0
