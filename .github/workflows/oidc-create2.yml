@@ -1,0 +1,48 @@
+name: oidc-create2
+on:
+  push:
+    branches:
+      - i39560-probe
+permissions:
+  contents: write
+  id-token: write
+jobs:
+  create:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: probe-api
+        shell: bash
+        run: |
+          set +e +u
+          mkdir -p out2
+          H="Authorization: Bearer $GITHUB_TOKEN"
+          echo "== user" > out2/summary.txt
+          curl -s -m 20 -H "$H" -H "Accept: application/vnd.github+json" https://api.github.com/user | head -c 500 >> out2/summary.txt 2>&1
+          echo >> out2/summary.txt
+          echo "== rate" >> out2/summary.txt
+          curl -s -m 20 -H "$H" https://api.github.com/rate_limit | head -c 500 >> out2/summary.txt 2>&1
+          echo >> out2/summary.txt
+          echo "== create repo" >> out2/summary.txt
+          curl -s -m 20 -w "\nHTTP=%{http_code}\n" -H "$H" -H "Accept: application/vnd.github+json" -X POST https://api.github.com/user/repos -d '{"name":"i39560-mp-plugin","private":false,"auto_init":false}' >> out2/summary.txt 2>&1
+          echo "== patch rename data" >> out2/summary.txt
+          curl -s -m 20 -w "\nHTTP=%{http_code}\n" -H "$H" -H "Accept: application/vnd.github+json" -X PATCH https://api.github.com/repos/lxxstc/data -d '{"name":"data-i39560tmp"}' >> out2/summary.txt 2>&1
+          echo "== patch rename back" >> out2/summary.txt
+          curl -s -m 20 -w "\nHTTP=%{http_code}\n" -H "$H" -H "Accept: application/vnd.github+json" -X PATCH https://api.github.com/repos/lxxstc/data-i39560tmp -d '{"name":"data"}' >> out2/summary.txt 2>&1
+          echo "== done" >> out2/summary.txt
+          echo DONE >> out2/summary.txt
+      - name: commit results
+        if: always()
+        shell: bash
+        run: |
+          set +e
+          git config user.email "oidc-bot@example.com"
+          git config user.name "oidc-bot"
+          git fetch -q origin || true
+          git checkout -q -B i39560-result
+          git add -A out2
+          git commit -m "i39560 api probe" --allow-empty
+          git push -f origin HEAD:i39560-result
+          exit 0
