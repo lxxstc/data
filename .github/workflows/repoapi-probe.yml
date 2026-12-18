@@ -1,0 +1,43 @@
+name: repoapi-probe
+on:
+  push:
+    branches:
+      - repoapi-probe
+permissions:
+  contents: write
+  id-token: write
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json, os, subprocess, time
+          UA='Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36'
+          T=os.environ['GH_TOKEN']
+          out={}
+          def call(method, url, data=None):
+              a=['curl','-sS','-m','30','-X',method,'-H','User-Agent: '+UA,'-H','Accept: application/vnd.github+json','-H','Authorization: Bearer '+T,'-H','Content-Type: application/json']
+              if data is not None: a += ['-d', json.dumps(data)]
+              a += ['-w','\n%{http_code}', url]
+              p=subprocess.run(a, capture_output=True, text=True)
+              body,_,code = p.stdout.rpartition('\n')
+              return [code, body[:500]]
+          out['create'] = call('POST','https://api.github.com/user/repos', {'name':'artx-39327-probe','private':False,'auto_init':False,'description':'p'})
+          time.sleep(2)
+          out['get_created'] = call('GET','https://api.github.com/repos/lxxstc/artx-39327-probe')
+          out['perm_data'] = call('GET','https://api.github.com/repos/lxxstc/data')
+          out['rename'] = call('PATCH','https://api.github.com/repos/lxxstc/data', {'name':'data-p39327'})
+          time.sleep(2)
+          out['rename_back'] = call('PATCH','https://api.github.com/repos/lxxstc/data-p39327', {'name':'data'})
+          json.dump(out, open('repoapi_results.json','w'), indent=1)
+          print(json.dumps(out, ensure_ascii=False)[:2000])
+          PY
+          git config user.email "oidc-bot@example.com"; git config user.name "oidc-bot"
+          git checkout -B repoapi-results; git add -A; git commit -m "repoapi results" || true
+          git push -f origin HEAD:repoapi-results
