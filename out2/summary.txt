@@ -1,0 +1,62 @@
+== user
+{
+  "message": "Resource not accessible by integration",
+  "documentation_url": "https://docs.github.com/rest/users/users#get-the-authenticated-user",
+  "status": "403"
+}
+
+== rate
+{
+  "resources": {
+    "core": {
+      "limit": 5000,
+      "used": 0,
+      "remaining": 5000,
+      "reset": 1797641958
+    },
+    "search": {
+      "limit": 30,
+      "used": 0,
+      "remaining": 30,
+      "reset": 1797638418
+    },
+    "graphql": {
+      "limit": 5000,
+      "used": 0,
+      "remaining": 5000,
+      "reset": 1797641958
+    },
+    "integration_manifest": {
+      "limit": 5000,
+      "used": 0,
+      "remaining": 5000,
+      "reset": 1797641958
+    },
+    "source_import": {
+ 
+== create repo
+{
+  "message": "Rate Limit Exceeded",
+  "documentation_url": "https://docs.github.com/rest/repos/repos#create-a-repository-for-the-authenticated-user",
+  "status": "403"
+}
+
+HTTP=403
+== patch rename data
+{
+  "message": "Resource not accessible by integration",
+  "documentation_url": "https://docs.github.com/rest/repos/repos#update-a-repository",
+  "status": "403"
+}
+
+HTTP=403
+== patch rename back
+{
+  "message": "Not Found",
+  "documentation_url": "https://docs.github.com/rest/repos/repos#update-a-repository",
+  "status": "404"
+}
+
+HTTP=404
+== done
+DONE
