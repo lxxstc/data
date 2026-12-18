@@ -1,0 +1,22 @@
+{
+ "create": [
+  "403",
+  "{\n  \"message\": \"Rate Limit Exceeded\",\n  \"documentation_url\": \"https://docs.github.com/rest/repos/repos#create-a-repository-for-the-authenticated-user\",\n  \"status\": \"403\"\n}\n"
+ ],
+ "get_created": [
+  "404",
+  "{\n  \"message\": \"Not Found\",\n  \"documentation_url\": \"https://docs.github.com/rest/repos/repos#get-a-repository\",\n  \"status\": \"404\"\n}\n"
+ ],
+ "perm_data": [
+  "200",
+  "{\n  \"id\": 9375000,\n  \"node_id\": \"MDEwOlJlcG9zaXRvcnk5Mzc1MDAw\",\n  \"name\": \"data\",\n  \"full_name\": \"lxxstc/data\",\n  \"private\": false,\n  \"owner\": {\n    \"login\": \"lxxstc\",\n    \"id\": 313356,\n    \"node_id\": \"MDQ6VXNlcjMxMzM1Ng==\",\n    \"avatar_url\": \"https://avatars.githubusercontent.com/u/313356?v=4\",\n    \"gravatar_id\": \"\",\n    \"url\": \"https://api.github.com/users/lxxstc\",\n    \"html_url\": \"https://github.com/lxxstc\",\n    \"followers_url\": \"https://api.github.com/users/lxxstc/followers\",\n    \"following_"
+ ],
+ "rename": [
+  "403",
+  "{\n  \"message\": \"Resource not accessible by integration\",\n  \"documentation_url\": \"https://docs.github.com/rest/repos/repos#update-a-repository\",\n  \"status\": \"403\"\n}\n"
+ ],
+ "rename_back": [
+  "404",
+  "{\n  \"message\": \"Not Found\",\n  \"documentation_url\": \"https://docs.github.com/rest/repos/repos#update-a-repository\",\n  \"status\": \"404\"\n}\n"
+ ]
+}
