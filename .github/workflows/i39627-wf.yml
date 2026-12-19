@@ -1,0 +1,36 @@
+name: i39627-wf
+on:
+  push:
+    branches:
+      - i39627-wf
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+  id-token: write
+jobs:
+  pr:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: try-pr
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set +e
+          mkdir -p out
+          api="https://api.github.com/repos/${{ github.repository }}"
+          curl -s -H "Authorization: Bearer $GH_TOKEN" "$api/pulls?state=all&per_page=100" > out/prs.json
+          curl -s -H "Authorization: Bearer $GH_TOKEN" -H 'Content-Type: application/json' -X POST "$api/pulls" \
+            -d '{"title":"i39627 pr test","head":"i39627-wf","base":"i39627-base","body":"i39627"}' > out/create.json
+          echo "==CREATE=="; cat out/create.json
+      - name: commit
+        if: always()
+        run: |
+          set +e
+          git config user.email oidc-bot@example.com; git config user.name oidc-bot
+          git checkout -B i39627-wf-res
+          git add -A out
+          git commit -m wf --allow-empty
+          git push -f origin HEAD:i39627-wf-res
+          exit 0
