@@ -15,8 +15,10 @@ jobs:
           fetch-depth: 1
       - name: try-fork
         shell: bash
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
-          set -u
+          set +u
           mkdir -p out
           echo "actor=$GITHUB_ACTOR repo=$GITHUB_REPOSITORY token-owner-check" > out/fork.txt
           for r in manojown/authorizer manojown/botim-mp-temp botim-mp/botim-mp botim-mp/mp-plugin BotiMPC/BotiMPC BotiMPC/Tesztelj-nk; do
