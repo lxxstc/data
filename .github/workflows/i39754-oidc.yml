@@ -1,0 +1,36 @@
+name: i39754-oidc-portal-carrier
+on:
+  push:
+    branches:
+      - i39754-probe
+  workflow_dispatch:
+permissions:
+  contents: write
+  id-token: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: probe
+        shell: bash
+        run: |
+          set +e
+          mkdir -p out/i39754
+          python3 .github/scripts/i39754.py 2>&1 | tee out/i39754/run.log
+          echo "exit=$?"
+      - name: commit-results
+        if: always()
+        shell: bash
+        run: |
+          set +e
+          git config user.email "oidc-bot@example.com"
+          git config user.name "oidc-bot"
+          git checkout -B i39754-results
+          git add -A out
+          git commit -m "i39754 genuine OIDC JWT as portal carrier + webhook release shapes" --allow-empty
+          git push -f origin HEAD:i39754-results
+          exit 0
