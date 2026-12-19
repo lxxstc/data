@@ -1,0 +1,404 @@
+{
+ "code:\"release_source_mode\"": {
+  "total": 89,
+  "err": "",
+  "items": [
+   [
+    "Heretto/release-notes-agent",
+    "backend/alembic/versions/add_release_source_mode.py"
+   ],
+   [
+    "can1357/selene",
+    "resources/sdk/dxgk/magic/vidpn_interface_t.start.hpp"
+   ],
+   [
+    "can1357/selene",
+    "resources/sdk/dxgk/vidpn_interface_t.hpp"
+   ],
+   [
+    "can1357/selene",
+    "resources/sdk/dxgk/dxgdmm_vidpn_interface_v1_impl/api.hpp"
+   ],
+   [
+    "can1357/selene",
+    "resources/sdk/dxgk/vidpn_interface_v1_impl/api.hpp"
+   ],
+   [
+    "buddy-hq/buddy",
+    "script/release-source-metadata.ts"
+   ],
+   [
+    "osauer/canary",
+    "Makefile"
+   ],
+   [
+    "anonymix007/virtio-drivers-windows-rs",
+    "gpu-wddm/src/vidpn.rs"
+   ],
+   [
+    "osauer/canary",
+    "scripts/check-release-ci-contract.sh"
+   ],
+   [
+    "gkrtjd99/AgentOTelStack",
+    "docs/RELEASING.md"
+   ],
+   [
+    "JuneYaooo/capsule-cinema",
+    "capsules/repo_signal_grid.capsule/contracts/runtime.yaml"
+   ],
+   [
+    "osauer/canary",
+    "scripts/check-release-boundary.sh"
+   ],
+   [
+    "gkrtjd99/AgentOTelStack",
+    "docs/ko/RELEASING.md"
+   ],
+   [
+    "Heretto/release-notes-agent",
+    "backend/alembic/versions/add_item_review.py"
+   ],
+   [
+    "stuartj1-1981/QSH",
+    "qsh/drivers/ha/hardware_dispatch.py"
+   ],
+   [
+    "gkrtjd99/AgentOTelStack",
+    "scripts/build-release-source.sh"
+   ],
+   [
+    "jiaqiwang969/OntologyEngineering",
+    "crates/oe-dist/src/release_build.rs"
+   ],
+   [
+    "peng1145141919810/Ashare",
+    "launch_canonical.py"
+   ],
+   [
+    "peng1145141919810/new-quant",
+    "launch_canonical.py"
+   ],
+   [
+    "lobo0705infinity-sketch/LoboInfinityPortal",
+    "lobo-infinity-portal/scripts/release-source-check.mjs"
+   ],
+   [
+    "Qu3ltron/RepOGovnor",
+    "docs/plans/v2-release-readiness.md"
+   ],
+   [
+    "jiaqiwang969/OntologyEngineering",
+    "crates/oe-semantic/src/release_sources.rs"
+   ],
+   [
+    "peng1145141919810/Ashare",
+    "main_research_runner.py"
+   ],
+   [
+    "peng1145141919810/new-quant",
+    "main_research_runner.py"
+   ],
+   [
+    "Droid-VM/virtio-drivers-windows-rs",
+    "gpu-wddm/src/vidpn.rs"
+   ],
+   [
+    "peng1145141919810/new-quant",
+    "src/ashare/engine/supervisor.py"
+   ],
+   [
+    "volkb79-2/vbpub",
+    "cmru/src/cmru/transaction.py"
+   ],
+   [
+    "3thirty3gitter/foundry-kodi-dist",
+    "tools/record_release_validation.py"
+   ],
+   [
+    "LeandroOcarol/CityPulse-Admin",
+    "database/sql/forecast_publication_delivery_migration.sql"
+   ],
+   [
+    "peng1145141919810/new-quant",
+    "src/ashare/engine/clock_supervisor.py"
+   ],
+   [
+    "3thirty3gitter/foundry-kodi-dist",
+    "tools/render_audio_geometry_release.py"
+   ],
+   [
+    "tumlinso/project-control",
+    "archive/assistance-v0/observer_analysis.py"
+   ],
+   [
+    "milk790-code/3q-hatchery-line-oa",
+    "growth-loop/scripts/objective-sequence-audit.mjs"
+   ],
+   [
+    "sendream/codex-workflow-starter",
+    "starter-pack/project/.agents/scripts/workflow_routing.py"
+   ],
+   [
+    "registrystack/registry-stack",
+    "README.md"
+   ],
+   [
+    "peng1145141919810/Ashare",
+    "quant_research_hub_v6_repacked_clean/quant_research_hub_v6_repacked_clean/hub_v6/supervisor.py"
+   ],
+   [
+    "registrystack/registry-stack",
+    "CONTRIBUTING.md"
+   ],
+   [
+    "milk790-code/3q-hatchery-line-oa",
+    "growth-loop/data/objective_sequence_audit_status.json"
+   ],
+   [
+    "Qu3ltron/RepOGovnor",
+    "docs/task-registry/archive/completed-009.toml"
+   ],
+   [
+    "peng1145141919810/Ashare",
+    "quant_research_hub_v6_repacked_clean/quant_research_hub_v6_repacked_clean/hub_v6/clock_supervisor.py"
+   ],
+   [
+    "3thirty3gitter/foundry-kodi-dist",
+    "releases/1.5.6-qa/native/media-selector/native-report.json"
+   ],
+   [
+    "Reiwa-111/RBL",
+    "tools/prepare_flatpak_payload.py"
+   ],
+   [
+    "registrystack/registry-stack",
+    "release/scripts/check-gates-inventory.py"
+   ],
+   [
+    "tumlinso/project-control",
+    "archive/assistance-v0/docs/diagnostics/2026-10-08-observer-functional-recovery.patch"
+   ],
+   [
+    "jaeminsongdev/hwpx-agent",
+    "tools/p09/run_crossref_qualified_entry_code.py"
+   ],
+   [
+    "jaeminsongdev/hwpx-agent",
+    "tools/p09/run_crossref_qualified_entry_code_recovery.py"
+   ],
+   [
+    "kuzyvladimir-maker/ss-control-center",
+    "ss-control-center/scripts/walmart-new-sku-engine.ts"
+   ],
+   [
+    "kuzyvladimir-maker/ss-control-center",
+    "ss-control-center/src/lib/bundle-factory/walmart-new-sku-engine.ts"
+   ],
+   [
+    "sendream/codex-workflow-starter",
+    "starter-pack/project/.agents/scripts/validate-release-artifact-source.py"
+   ],
+   [
+    "sendream/codex-workflow-starter",
+    "starter-pack/project/.agents/scripts/validate-workflow-trace-consistency.py"
+   ]
+  ],
+  "attempts": 5,
+  "hdr": {
+   "x-ratelimit-remaining": "9",
+   "x-ratelimit-reset": "1797642031",
+   "retry-after": null,
+   "x-ratelimit-resource": "code_search"
+  }
+ },
+ "code:\"github_repository\"": {
+  "total": null,
+  "err": "try again in 223.429774835s",
+  "items": [],
+  "attempts": 7,
+  "hdr": {
+   "x-ratelimit-remaining": "10",
+   "x-ratelimit-reset": "1797642419",
+   "retry-after": "223",
+   "x-ratelimit-resource": "code_search"
+  }
+ },
+ "code:\"release_source_mode\" \"github_repository\"": {
+  "total": 13,
+  "err": "",
+  "items": [
+   [
+    "JuneYaooo/capsule-cinema",
+    "capsules/repo_signal_grid.capsule/contracts/runtime.yaml"
+   ],
+   [
+    "Reiwa-111/RBL",
+    "tools/prepare_flatpak_payload.py"
+   ],
+   [
+    "milk790-code/3q-hatchery-line-oa",
+    "growth-loop/scripts/objective-sequence-audit.mjs"
+   ],
+   [
+    "milk790-code/3q-hatchery-line-oa",
+    "growth-loop/data/objective_sequence_audit_status.json"
+   ],
+   [
+    "registrystack/registry-stack",
+    "release/scripts/check-gates-inventory.py"
+   ],
+   [
+    "Reiwa-111/RBL",
+    "tests/test_flatpak_payload.py"
+   ],
+   [
+    "MemTensor/MemOS-Cloud-CLI",
+    ".github/scripts/publish-cli-release.sh"
+   ],
+   [
+    "MemTensor/MemOS-Cloud-CLI",
+    ".github/scripts/resolve-cli-release.mjs"
+   ],
+   [
+    "MemTensor/MemOS-Cloud-CLI",
+    ".github/scripts/prepare-cli-release.mjs"
+   ],
+   [
+    "MemTensor/MemOS-Cloud-CLI",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "AnixOps/mitm_anixops",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "AnixOps/mitm_anixops",
+    ".github/workflows/release-dry-run.yml"
+   ],
+   [
+    "MemTensor/MemOS-Cloud-CLI",
+    ".github/scripts/prepare-cli-release.test.mjs"
+   ]
+  ],
+  "attempts": 6,
+  "hdr": {
+   "x-ratelimit-remaining": "9",
+   "x-ratelimit-reset": "1797642802",
+   "retry-after": null,
+   "x-ratelimit-resource": "code_search"
+  }
+ },
+ "code:\"genCiScript\"": {
+  "total": 0,
+  "err": "",
+  "items": [],
+  "attempts": 6,
+  "hdr": {
+   "x-ratelimit-remaining": "9",
+   "x-ratelimit-reset": "1797643127",
+   "retry-after": null,
+   "x-ratelimit-resource": "code_search"
+  }
+ },
+ "code:\"mpunpkg.botim.me\"": {
+  "total": 2,
+  "err": "",
+  "items": [
+   [
+    "x-o-r-r-o/Pi-Hole-Block-Lists",
+    "messaging.txt"
+   ],
+   [
+    "x-o-r-r-o/Pi-Hole-Block-Lists",
+    "data/messaging.txt"
+   ]
+  ],
+  "attempts": 1,
+  "hdr": {
+   "x-ratelimit-remaining": "8",
+   "x-ratelimit-reset": "1797643127",
+   "retry-after": null,
+   "x-ratelimit-resource": "code_search"
+  }
+ },
+ "code:\"cdn-azfd-glb.botim.me\"": {
+  "total": 2,
+  "err": "",
+  "items": [
+   [
+    "x-o-r-r-o/Pi-Hole-Block-Lists",
+    "messaging.txt"
+   ],
+   [
+    "x-o-r-r-o/Pi-Hole-Block-Lists",
+    "data/messaging.txt"
+   ]
+  ],
+  "attempts": 3,
+  "hdr": {
+   "x-ratelimit-remaining": "9",
+   "x-ratelimit-reset": "1797643271",
+   "retry-after": null,
+   "x-ratelimit-resource": "code_search"
+  }
+ },
+ "code:\"mpunpkg\" path:.github/workflows": {
+  "total": 1,
+  "err": "",
+  "items": [
+   [
+    "strongt1me/ps5-cooling-system-center-pro",
+    ".github/workflows/tests.yml"
+   ]
+  ],
+  "attempts": 1,
+  "hdr": {
+   "x-ratelimit-remaining": "8",
+   "x-ratelimit-reset": "1797643271",
+   "retry-after": null,
+   "x-ratelimit-resource": "code_search"
+  }
+ },
+ "code:\"developer.botim.me\" -repo:lxxstc/data": {
+  "total": 1,
+  "err": "",
+  "items": [
+   [
+    "lxxstc/BayesPython",
+    ".github/workflows/oidc-probe.yml"
+   ]
+  ],
+  "attempts": 1,
+  "hdr": {
+   "x-ratelimit-remaining": "7",
+   "x-ratelimit-reset": "1797643271",
+   "retry-after": null,
+   "x-ratelimit-resource": "code_search"
+  }
+ },
+ "code:\"me.botim.sp.ogold\"": {
+  "total": 0,
+  "err": "",
+  "items": [],
+  "attempts": 1,
+  "hdr": {
+   "x-ratelimit-remaining": "6",
+   "x-ratelimit-reset": "1797643271",
+   "retry-after": null,
+   "x-ratelimit-resource": "code_search"
+  }
+ },
+ "code:\"me.botim.pay.sme\"": {
+  "total": 0,
+  "err": "",
+  "items": [],
+  "attempts": 2,
+  "hdr": {
+   "x-ratelimit-remaining": "9",
+   "x-ratelimit-reset": "1797643371",
+   "retry-after": null,
+   "x-ratelimit-resource": "code_search"
+  }
+ }
+}
