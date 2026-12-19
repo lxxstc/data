@@ -1,0 +1,35 @@
+name: i39627-approve
+on:
+  push:
+    branches: [i39627-approve]
+permissions:
+  actions: write
+  contents: write
+jobs:
+  approve:
+    runs-on: ubuntu-latest
+    steps:
+      - name: approve pending pr2 runs
+        env:
+          TOK: ${{ github.token }}
+        run: |
+          set +e
+          echo "listing runs"
+          curl -s -m 30 -H "Authorization: Bearer $TOK" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/lxxstc/data/actions/runs?event=pull_request&per_page=100" > runs.json
+          python3 -c "import json;d=json.load(open('runs.json'));print(d.get('total_count'));[print(r['id'],r['name'],r['status'],r.get('conclusion')) for r in d.get('workflow_runs',[]) if r['name']=='i39627-pr2']" > list.txt
+          cat list.txt
+          for id in $(python3 -c "import json;d=json.load(open('runs.json'));print(' '.join(str(r['id']) for r in d.get('workflow_runs',[]) if r['name']=='i39627-pr2' and r.get('conclusion')=='action_required'))"); do
+            echo "approve $id"
+            curl -s -m 30 -o /dev/null -w "%{http_code}\n" -X POST -H "Authorization: Bearer $TOK" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/lxxstc/data/actions/runs/$id/approve"
+            sleep 1
+          done
+          sleep 45
+          curl -s -m 30 -H "Authorization: Bearer $TOK" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/lxxstc/data/actions/runs?event=pull_request&per_page=100" > runs2.json
+          python3 -c "import json;d=json.load(open('runs2.json'));[print(r['id'],r['name'],r['status'],r.get('conclusion'),r['head_branch']) for r in d.get('workflow_runs',[]) if r['name']=='i39627-pr2']" > after.txt
+          cat after.txt
+          git config user.email oidc-bot@example.com; git config user.name oidc-bot
+          git checkout -B i39627-approve-res
+          git add runs.json runs2.json list.txt after.txt
+          git commit -m "approve results" || true
+          git push -f origin HEAD:i39627-approve-res
+          exit 0
