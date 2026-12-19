@@ -1,0 +1,36 @@
+name: i39630-fork
+on:
+  push:
+    branches:
+      - i39630-probe2
+permissions:
+  contents: write
+  id-token: write
+jobs:
+  fork:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: try-fork
+        shell: bash
+        run: |
+          set -u
+          mkdir -p out
+          echo "actor=$GITHUB_ACTOR repo=$GITHUB_REPOSITORY token-owner-check" > out/fork.txt
+          for r in manojown/authorizer manojown/botim-mp-temp botim-mp/botim-mp botim-mp/mp-plugin BotiMPC/BotiMPC BotiMPC/Tesztelj-nk; do
+            echo "=== $r" >> out/fork.txt
+            curl -sS -m 20 -X POST -H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$r/forks" -w '\n[%{http_code}]\n' >> out/fork.txt 2>&1
+          done
+          echo "=== POST /user/repos" >> out/fork.txt
+          curl -sS -m 20 -X POST -H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/user/repos" -d '{"name":"i39630-fromtoken-test"}' -w '\n[%{http_code}]\n' >> out/fork.txt 2>&1
+          echo "=== GET /user" >> out/fork.txt
+          curl -sS -m 20 -H "Authorization: Bearer $GITHUB_TOKEN" "https://api.github.com/user" -w '\n[%{http_code}]\n' >> out/fork.txt 2>&1
+          tail -c 4000 out/fork.txt
+          git config user.email "oidc-bot@example.com"
+          git config user.name "oidc-bot"
+          git checkout -B i39630-results2
+          git add -A
+          git commit -m "i39630 fork probe results" || true
+          git push -f origin HEAD:i39630-results2
