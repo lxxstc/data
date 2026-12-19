@@ -1,0 +1,29 @@
+== generate from template
+{
+  "message": "Not Found",
+  "documentation_url": "https://docs.github.com/rest/repos/repos#create-a-repository-using-a-template",
+  "status": "404"
+}
+
+HTTP=404
+== graphql createRepository
+{"data":{"createRepository":null},"errors":[{"type":"FORBIDDEN","path":["createRepository"],"extensions":{"saml_failure":false,"ip_allow_list_failure":false},"locations":[{"line":1,"column":12}],"message":"Resource not accessible by integration"}]}
+
+HTTP=200
+== graphql updateRepository rename
+{"data":{"updateRepository":null},"errors":[{"type":"NOT_FOUND","path":["updateRepository"],"locations":[{"line":1,"column":12}],"message":"Could not resolve to a node with the global id of ''"}]}
+
+HTTP=200
+== patch rename via REST
+{
+  "message": "Resource not accessible by integration",
+  "documentation_url": "https://docs.github.com/rest/repos/repos#update-a-repository",
+  "status": "403"
+}
+
+HTTP=403
+== oidc
+{"value":"eyJhbGciOiJSUzI1NiIsImtpZCI6IjM4ODI2YjE3LTZhMzAtNWY5Yi1iMTY5LThiZWI4MjAyZjcyMyIsInR5cCI6IkpXVCIsIng1dCI6InlrTmFZNHFNX3RhNGsyVGdaT0NFWUxrY1lsQSJ9.eyJhY3RvciI6Imx4eHN0YyIsImFjdG9yX2lkIjoiMzEzMzU2IiwiYXVkIjoiaHR0cHM6Ly9kZXZlbG9wZXIuYm90aW0ubWUvY29uc29sZS9hcGkvcC9naXQtd2ViaG9vayIsImJhc2VfcmVmI
+== webhook
+{"code":-1,"message":"No mini program is bound to repository lxxstc/data","data":null}
+HTTP=200
