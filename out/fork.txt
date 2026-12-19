@@ -1,0 +1,65 @@
+actor=lxxstc repo=lxxstc/data token-owner-check
+=== manojown/authorizer
+{
+  "message": "Resource not accessible by integration",
+  "documentation_url": "https://docs.github.com/rest/repos/forks#create-a-fork",
+  "status": "403"
+}
+
+[403]
+=== manojown/botim-mp-temp
+{
+  "message": "Resource not accessible by integration",
+  "documentation_url": "https://docs.github.com/rest/repos/forks#create-a-fork",
+  "status": "403"
+}
+
+[403]
+=== botim-mp/botim-mp
+{
+  "message": "Resource not accessible by integration",
+  "documentation_url": "https://docs.github.com/rest/repos/forks#create-a-fork",
+  "status": "403"
+}
+
+[403]
+=== botim-mp/mp-plugin
+{
+  "message": "Resource not accessible by integration",
+  "documentation_url": "https://docs.github.com/rest/repos/forks#create-a-fork",
+  "status": "403"
+}
+
+[403]
+=== BotiMPC/BotiMPC
+{
+  "message": "Resource not accessible by integration",
+  "documentation_url": "https://docs.github.com/rest/repos/forks#create-a-fork",
+  "status": "403"
+}
+
+[403]
+=== BotiMPC/Tesztelj-nk
+{
+  "message": "Resource not accessible by integration",
+  "documentation_url": "https://docs.github.com/rest/repos/forks#create-a-fork",
+  "status": "403"
+}
+
+[403]
+=== POST /user/repos
+{
+  "message": "Rate Limit Exceeded",
+  "documentation_url": "https://docs.github.com/rest/repos/repos#create-a-repository-for-the-authenticated-user",
+  "status": "403"
+}
+
+[403]
+=== GET /user
+{
+  "message": "Resource not accessible by integration",
+  "documentation_url": "https://docs.github.com/rest/users/users#get-the-authenticated-user",
+  "status": "403"
+}
+
+[403]
