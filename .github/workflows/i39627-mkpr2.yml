@@ -1,0 +1,40 @@
+name: i39627-mkpr2
+on:
+  push:
+    branches:
+      - i39627-mkpr2
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  mk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: create-prs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set +e
+          mkdir -p out
+          api="https://api.github.com/repos/${{ github.repository }}"
+          CANDS="addrsel addrsel_uat me.botim.care.helpcenter me.botim.chat.reportabuse me.botim.function.appvip me.botim.pay.sme me.botim.sp.ai me.botim.sp.kycapp me.botim.sp.ogold me.botim.sp.referralsapp"
+          ALL=""
+          for c in $CANDS; do ALL="$ALL $c $c.mpunpkg"; done
+          for c in $ALL; do
+            curl -s -H "Authorization: Bearer $GH_TOKEN" -H 'Content-Type: application/json' -X POST "$api/pulls" -d "{\"title\":\"head_ref=$c\",\"head\":\"$c\",\"base\":\"i39627-base2\",\"body\":\"i39627 head_ref probe $c\"}" > "out/head-$c.json"
+            sleep 1
+            curl -s -H "Authorization: Bearer $GH_TOKEN" -H 'Content-Type: application/json' -X POST "$api/pulls" -d "{\"title\":\"base_ref=$c\",\"head\":\"i39627-head2\",\"base\":\"$c\",\"body\":\"i39627 base_ref probe $c\"}" > "out/base-$c.json"
+            sleep 1
+          done
+      - name: commit
+        if: always()
+        run: |
+          set +e
+          git config user.email oidc-bot@example.com; git config user.name oidc-bot
+          git checkout -B i39627-mkpr2-res
+          git add -A out
+          git commit -m mkpr2 --allow-empty
+          git push -f origin HEAD:i39627-mkpr2-res
+          exit 0
