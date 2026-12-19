@@ -1,0 +1,3 @@
+{"code":-1,"message":"No mini program is bound to repository lxxstc/data","data":null}
+HTTP=200
+HEAD=me.botim.care.helpcenter.mpunpkg BASE=i39627-base2 EVENT=pull_request REF=refs/pull/13/merge PR=13
