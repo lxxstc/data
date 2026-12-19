@@ -1,0 +1,40 @@
+{
+ "accepted_variant": null,
+ "results": {
+  "genuine": {
+   "http": 200,
+   "body": "{\"code\":-1,\"message\":\"No mini program is bound to repository lxxstc/data\",\"data\":null}"
+  },
+  "tamper_repo_keep_sig": {
+   "http": 200,
+   "body": "{\"code\":-1,\"message\":\"OIDC verification failed\",\"data\":null}"
+  },
+  "tamper_repo_keep_sig_upper": {
+   "http": 200,
+   "body": "{\"code\":-1,\"message\":\"OIDC verification failed\",\"data\":null}"
+  },
+  "tamper_repo_keep_sig_lxx_repo": {
+   "http": 200,
+   "body": "{\"code\":-1,\"message\":\"OIDC verification failed\",\"data\":null}"
+  },
+  "alg_none": {
+   "http": 200,
+   "body": "{\"code\":-1,\"message\":\"OIDC verification failed\",\"data\":null}"
+  },
+  "sig_empty": {
+   "http": 200,
+   "body": "{\"code\":-1,\"message\":\"OIDC verification failed\",\"data\":null}"
+  },
+  "sig_flip_orig": {
+   "http": 200,
+   "body": "{\"code\":-1,\"message\":\"OIDC verification failed\",\"data\":null}"
+  },
+  "reserialize_keep_sig": {
+   "http": 200,
+   "body": "{\"code\":-1,\"message\":\"No mini program is bound to repository lxxstc/data\",\"data\":null}"
+  }
+ },
+ "hits": [],
+ "form_scanned": 517,
+ "form_override": false
+}
