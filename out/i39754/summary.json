@@ -1,0 +1,213 @@
+{
+ "total_requests": 461,
+ "non_gate82_count": 17,
+ "non_gate82": [
+  {
+   "phase": "webhook",
+   "label": "baseline_mp_only",
+   "method": "POST",
+   "url": "https://developer.botim.me/console/api/p/git-webhook",
+   "http": 200,
+   "len": 86,
+   "body": "{\"code\":-1,\"message\":\"No mini program is bound to repository lxxstc/data\",\"data\":null}"
+  },
+  {
+   "phase": "webhook",
+   "label": "mp_event_release",
+   "method": "POST",
+   "url": "https://developer.botim.me/console/api/p/git-webhook",
+   "http": 200,
+   "len": 86,
+   "body": "{\"code\":-1,\"message\":\"No mini program is bound to repository lxxstc/data\",\"data\":null}"
+  },
+  {
+   "phase": "webhook",
+   "label": "mp_event_tag",
+   "method": "POST",
+   "url": "https://developer.botim.me/console/api/p/git-webhook",
+   "http": 200,
+   "len": 86,
+   "body": "{\"code\":-1,\"message\":\"No mini program is bound to repository lxxstc/data\",\"data\":null}"
+  },
+  {
+   "phase": "webhook",
+   "label": "mp_event_push_tag",
+   "method": "POST",
+   "url": "https://developer.botim.me/console/api/p/git-webhook",
+   "http": 200,
+   "len": 86,
+   "body": "{\"code\":-1,\"message\":\"No mini program is bound to repository lxxstc/data\",\"data\":null}"
+  },
+  {
+   "phase": "webhook",
+   "label": "mp_event_create_tag",
+   "method": "POST",
+   "url": "https://developer.botim.me/console/api/p/git-webhook",
+   "http": 200,
+   "len": 86,
+   "body": "{\"code\":-1,\"message\":\"No mini program is bound to repository lxxstc/data\",\"data\":null}"
+  },
+  {
+   "phase": "webhook",
+   "label": "mp_action_only",
+   "method": "POST",
+   "url": "https://developer.botim.me/console/api/p/git-webhook",
+   "http": 200,
+   "len": 86,
+   "body": "{\"code\":-1,\"message\":\"No mini program is bound to repository lxxstc/data\",\"data\":null}"
+  },
+  {
+   "phase": "webhook",
+   "label": "mp_release_obj",
+   "method": "POST",
+   "url": "https://developer.botim.me/console/api/p/git-webhook",
+   "http": 200,
+   "len": 86,
+   "body": "{\"code\":-1,\"message\":\"No mini program is bound to repository lxxstc/data\",\"data\":null}"
+  },
+  {
+   "phase": "webhook",
+   "label": "hdr_release_mp",
+   "method": "POST",
+   "url": "https://developer.botim.me/console/api/p/git-webhook",
+   "http": 200,
+   "len": 86,
+   "body": "{\"code\":-1,\"message\":\"No mini program is bound to repository lxxstc/data\",\"data\":null}"
+  },
+  {
+   "phase": "webhook",
+   "label": "hdr_push_tag_mp",
+   "method": "POST",
+   "url": "https://developer.botim.me/console/api/p/git-webhook",
+   "http": 200,
+   "len": 86,
+   "body": "{\"code\":-1,\"message\":\"No mini program is bound to repository lxxstc/data\",\"data\":null}"
+  },
+  {
+   "phase": "webhook",
+   "label": "hdr_create_mp",
+   "method": "POST",
+   "url": "https://developer.botim.me/console/api/p/git-webhook",
+   "http": 200,
+   "len": 86,
+   "body": "{\"code\":-1,\"message\":\"No mini program is bound to repository lxxstc/data\",\"data\":null}"
+  },
+  {
+   "phase": "webhook",
+   "label": "json_event_release",
+   "method": "POST",
+   "url": "https://developer.botim.me/console/api/p/git-webhook",
+   "http": 500,
+   "len": 0,
+   "body": ""
+  },
+  {
+   "phase": "webhook",
+   "label": "json_github_release",
+   "method": "POST",
+   "url": "https://developer.botim.me/console/api/p/git-webhook",
+   "http": 500,
+   "len": 0,
+   "body": ""
+  },
+  {
+   "phase": "webhook",
+   "label": "json_github_push_tag",
+   "method": "POST",
+   "url": "https://developer.botim.me/console/api/p/git-webhook",
+   "http": 500,
+   "len": 0,
+   "body": ""
+  },
+  {
+   "phase": "webhook",
+   "label": "json_github_create_tag",
+   "method": "POST",
+   "url": "https://developer.botim.me/console/api/p/git-webhook",
+   "http": 500,
+   "len": 0,
+   "body": ""
+  },
+  {
+   "phase": "webhook",
+   "label": "form_event_release",
+   "method": "POST",
+   "url": "https://developer.botim.me/console/api/p/git-webhook",
+   "http": 500,
+   "len": 0,
+   "body": ""
+  },
+  {
+   "phase": "webhook",
+   "label": "query_oidc_release",
+   "method": "POST",
+   "url": "https://developer.botim.me/console/api/p/git-webhook?oidc_jwt=eyJhbGciOiJSUzI1NiIsImtpZCI6IjM4ODI2YjE3LTZhMzAtNWY5Yi1iMTY5LThiZWI4MjAyZjcyMyIsInR5cCI6IkpXVCIsIng1dCI6InlrTmFZNHFNX3RhNGsyVGdaT0NFWUxrY1lsQSJ9.eyJhY3RvciI6Imx4eHN0YyIsImFjdG9yX2lkIjoiMzEzMzU2IiwiYXVkIjoiaHR0cHM6Ly9kZXZlbG9wZXIuYm90aW0ubWUvY29uc29sZS9hcGkvcC9naXQtd2ViaG9vayIsImJhc2VfcmVmIjoiIiwiY2hlY2tfcnVuX2lkIjoiMTU1NjQzMDc3NDIwIiwiZXZlbnRfbmFtZSI6InB1c2giLCJleHAiOjE3OTc2NTQ3NjQsImhlYWRfcmVmIjoiIiwiaWF0IjoxNzk3NjU0NDY0LCJpc3MiOiJodHRwczovL3Rva2VuLmFjdGlvbnMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwiam9iX3dvcmtmbG93X3JlZiI6Imx4eHN0Yy9kYXRhLy5naXRodWIvd29ya2Zsb3dzL2kzOTc1NC1vaWRjLnltbEByZWZzL2hlYWRzL2kzOTc1NC1wcm9iZSIsImpvYl93b3JrZmxvd19zaGEiOiI3ODRiNzU0YzVhMjNhNDE2YTdkMjRkODJjYTdhMGVhNDk0MzY3MjAwIiwianRpIjoiMTA1NDlmNWYtMjM2Yi00OWVmLWExMGItNGE1ODBiOTBmNjY3IiwibmJmIjoxNzk3NjU0MTY0LCJyZWYiOiJyZWZzL2hlYWRzL2kzOTc1NC1wcm9iZSIsInJlZl9wcm90ZWN0ZWQiOiJmYWxzZSIsInJlZl90eXBlIjoiYnJhbmNoIiwicmVwb3NpdG9yeSI6Imx4eHN0Yy9kYXRhIiwicmVwb3NpdG9yeV9pZCI6IjkzNzUwMDAiLCJyZXBvc2l0b3J5X293bmVyIjoibHh4c3RjIiwicmVwb3NpdG9yeV9vd25lcl9pZCI6IjMxMzM1NiIsInJlcG9zaXRvcnlfdmlzaWJpbGl0eSI6InB1YmxpYyIsInJ1bl9hdHRlbXB0IjoiMSIsInJ1bl9pZCI6IjUwNDQyODc2NzE5IiwicnVuX251bWJlciI6IjEiLCJydW5uZXJfZW52aXJvbm1lbnQiOiJnaXRodWItaG9zdGVkIiwic2hhIjoiNzg0Yjc1NGM1YTIzYTQxNmE3ZDI0ZDgyY2E3YTBlYTQ5NDM2NzIwMCIsInN1YiI6InJlcG86bHh4c3RjL2RhdGE6cmVmOnJlZnMvaGVhZHMvaTM5NzU0LXByb2JlIiwid29ya2Zsb3ciOiJpMzk3NTQtb2lkYy1wb3J0YWwtY2FycmllciIsIndvcmtmbG93X3JlZiI6Imx4eHN0Yy9kYXRhLy5naXRodWIvd29ya2Zsb3dzL2kzOTc1NC1vaWRjLnltbEByZWZzL2hlYWRzL2kzOTc1NC1wcm9iZSIsIndvcmtmbG93X3NoYSI6Ijc4NGI3NTRjNWEyM2E0MTZhN2QyNGQ4MmNhN2EwZWE0OTQzNjcyMDAifQ.cjljDtFCcYNebkHRe4k_LVNsn-Hmk7VOqfUM_16S01aIMXSPr3ftdXCU1NYvjK8X_B1O0lEgod4zVALu3I_rZrngM5srEmoQ0NNvjVg1wmo597eX7Rze3DdiwX6LtQmm3d2qxs2zMtw51wRg9qZ-_RB-AwgqZ5nje2bSRTDjFm7Y_zplCm-cMa-6e2GGgvHDMeWryoz5JtFHE9Q1hNSjI-na2EzEgCV7hFqiOsD9TtJ5VmSkgAHLYNwZgtVY91pUDmA4SXjg-fVQqXcy0YcLH24G5Bp0CEM0tuARKC7QmSIlu7cPkRvsKsz1CMRhbrIO3qfg2Mp8NBmr58yku-BWIw&event=release&ref=refs%2Ftags%2Fv1.0.0",
+   "http": 500,
+   "len": 0,
+   "body": ""
+  },
+  {
+   "phase": "login",
+   "label": "login_json_authcode_jwt_only",
+   "method": "POST",
+   "url": "https://developer.botim.me/console/api/p/login",
+   "http": 200,
+   "len": 64,
+   "body": "{\"code\":-1,\"status\":422,\"message\":\"\\\"redirectUri\\\" is required\"}"
+  }
+ ],
+ "portal_business_hits": [],
+ "token_claims": {
+  "actor": "lxxstc",
+  "actor_id": "313356",
+  "aud": "https://developer.botim.me/console/api/p/git-webhook",
+  "base_ref": "",
+  "check_run_id": "155643077420",
+  "event_name": "push",
+  "exp": 1797654454,
+  "head_ref": "",
+  "iat": 1797654154,
+  "iss": "https://token.actions.githubusercontent.com",
+  "job_workflow_ref": "lxxstc/data/.github/workflows/i39754-oidc.yml@refs/heads/i39754-probe",
+  "job_workflow_sha": "784b754c5a23a416a7d24d82ca7a0ea494367200",
+  "jti": "613072a7-67e5-4ac4-bd74-dbeace8447e0",
+  "nbf": 1797653854,
+  "ref": "refs/heads/i39754-probe",
+  "ref_protected": "false",
+  "ref_type": "branch",
+  "repository": "lxxstc/data",
+  "repository_id": "9375000",
+  "repository_owner": "lxxstc",
+  "repository_owner_id": "313356",
+  "repository_visibility": "public",
+  "run_attempt": "1",
+  "run_id": "50442876719",
+  "run_number": "1",
+  "runner_environment": "github-hosted",
+  "sha": "784b754c5a23a416a7d24d82ca7a0ea494367200",
+  "sub": "repo:lxxstc/data:ref:refs/heads/i39754-probe",
+  "workflow": "i39754-oidc-portal-carrier",
+  "workflow_ref": "lxxstc/data/.github/workflows/i39754-oidc.yml@refs/heads/i39754-probe",
+  "workflow_sha": "784b754c5a23a416a7d24d82ca7a0ea494367200"
+ },
+ "appids": [
+  "addrsel",
+  "addrsel_uat",
+  "me.botim.care.helpcenter",
+  "me.botim.care.helpcenter.mpunpkg",
+  "me.botim.chat.reportabuse",
+  "me.botim.chat.reportabuse.mpunpkg",
+  "me.botim.function.appvip",
+  "me.botim.function.appvip.mpunpkg",
+  "me.botim.pay.sme",
+  "me.botim.pay.sme.mpunpkg",
+  "me.botim.sp.ai",
+  "me.botim.sp.ai.mpunpkg",
+  "me.botim.sp.kycapp",
+  "me.botim.sp.kycapp.mpunpkg",
+  "me.botim.sp.ogold",
+  "me.botim.sp.ogold.mpunpkg",
+  "me.botim.sp.referralsapp",
+  "me.botim.sp.referralsapp.mpunpkg"
+ ]
+}
