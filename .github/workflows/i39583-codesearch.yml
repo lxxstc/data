@@ -1,0 +1,68 @@
+name: i39583-code-search
+on:
+  push:
+    branches:
+      - i39583-probe
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json, os, subprocess, urllib.parse, time
+          TOK = os.environ.get('GH_TOKEN','')
+          UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36'
+          def gh(url):
+              o = subprocess.run(['curl','-sS','-m','40','-D','/tmp/hdr','-H','User-Agent: '+UA,'-H','Accept: application/vnd.github+json','-H','Authorization: Bearer '+TOK, url], capture_output=True, text=True).stdout
+              try: d = json.loads(o)
+              except Exception: d = {'_raw': o[:500]}
+              hdr = {}
+              try:
+                  for line in open('/tmp/hdr', errors='ignore'):
+                      if ':' in line:
+                          k,v = line.split(':',1); hdr[k.strip().lower()] = v.strip()
+              except Exception: pass
+              d['_hdr'] = {k: hdr.get(k) for k in ('x-ratelimit-remaining','x-ratelimit-reset','retry-after','x-ratelimit-resource')}
+              return d
+          code_qs = [
+            '"release_source_mode"',
+            '"github_repository"',
+            '"release_source_mode" "github_repository"',
+            '"genCiScript"',
+            '"mpunpkg.botim.me"',
+            '"cdn-azfd-glb.botim.me"',
+            '"mpunpkg" path:.github/workflows',
+            '"developer.botim.me" -repo:lxxstc/data',
+            '"me.botim.sp.ogold"',
+            '"me.botim.pay.sme"',
+          ]
+          out = {}
+          for q in code_qs:
+              key = 'code:'+q
+              entry = None
+              for attempt in range(1,7):
+                  d = gh('https://api.github.com/search/code?q=%s&per_page=50' % urllib.parse.quote(q))
+                  msg = d.get('message') or ''
+                  entry = {'total': d.get('total_count'), 'err': msg,
+                           'items': [[i.get('repository',{}).get('full_name'), i.get('path')] for i in d.get('items',[])[:50]],
+                           'attempts': attempt, 'hdr': d.get('_hdr')}
+                  print('=== '+q, json.dumps(entry, ensure_ascii=False)[:1200], flush=True)
+                  if not msg:
+                      break
+                  time.sleep(65 if 'secondary' in msg.lower() or 'try again' in msg.lower() else 20)
+              out[key] = entry
+              time.sleep(20)
+          json.dump(out, open('codesearch_results.json','w'), indent=1)
+          git config user.email "oidc-bot@example.com"; git config user.name "oidc-bot"
+          git checkout -B i39583-results; git add -A
+          git commit -m "i39583 code search results" || true
+          git push -f origin HEAD:i39583-results
+          echo DONE
+PY
