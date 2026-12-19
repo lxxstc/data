@@ -1,0 +1,54 @@
+name: i39582-probe
+on:
+  push:
+    branches:
+      - i39582-probe
+permissions:
+  contents: write
+  id-token: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: probe-creators
+        shell: bash
+        run: |
+          set +e +u
+          mkdir -p out3
+          H="Authorization: Bearer $GH_TOKEN"
+          A="Accept: application/vnd.github+json"
+          {
+          echo "== generate from template"
+          curl -s -m 30 -w "\nHTTP=%{http_code}\n" -H "$H" -H "$A" -H "Content-Type: application/json" -X POST https://api.github.com/repos/lxxstc/data/generate -d '{"owner":"lxxstc","name":"i39582-template-test","private":false,"include_all_branches":false}'
+          echo "== graphql createRepository"
+          curl -s -m 30 -w "\nHTTP=%{http_code}\n" -H "$H" -H "Content-Type: application/json" -X POST https://api.github.com/graphql -d '{"query":"mutation { createRepository(input:{name:\"i39582-graphql-test\", visibility:PUBLIC, hasIssuesEnabled:true}) { repository { name url } } }"}'
+          echo "== graphql updateRepository rename"
+          curl -s -m 30 -w "\nHTTP=%{http_code}\n" -H "$H" -H "Content-Type: application/json" -X POST https://api.github.com/graphql -d "{\"query\":\"mutation { updateRepository(input:{repositoryId:\\\"$(curl -s -m 20 -H "$H" https://api.github.com/repos/lxxstc/data | sed -n 's/.*\\\"node_id\\\": *\\\"\\([^\\\"]*\\)\\\".*/\\1/p')\\\", name:\\\"data-39582\\\"}) { repository { name } } }\"}"
+          echo "== patch rename via REST"
+          curl -s -m 30 -w "\nHTTP=%{http_code}\n" -H "$H" -H "$A" -H "Content-Type: application/json" -X PATCH https://api.github.com/repos/lxxstc/data -d '{"name":"data-39582"}'
+          echo "== oidc"
+          curl -s -m 15 -H "Authorization: Bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=https://developer.botim.me/console/api/p/git-webhook" | head -c 300
+          echo
+          echo "== webhook"
+          JWT=$(curl -s -m 15 -H "Authorization: Bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=https://developer.botim.me/console/api/p/git-webhook" | sed -E 's/.*"value":"([^"]+)".*/\1/')
+          printf '%s' "$JWT" > /tmp/jwt.txt
+          curl -s -m 30 -w "\nHTTP=%{http_code}\n" -F "oidc_jwt=</tmp/jwt.txt" https://developer.botim.me/console/api/p/git-webhook
+          } > out3/summary.txt 2>&1
+      - name: commit results
+        if: always()
+        shell: bash
+        run: |
+          set +e
+          git config user.email "oidc-bot@example.com"
+          git config user.name "oidc-bot"
+          git fetch -q origin || true
+          git checkout -q -B i39582-result
+          git add -A out3
+          git commit -m "i39582 creator probe" --allow-empty
+          git push -f origin HEAD:i39582-result
+          exit 0
