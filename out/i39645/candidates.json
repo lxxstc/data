@@ -1,0 +1,1402 @@
+[
+ {
+  "repo": "github.com/1038lab/ComfyUI-QwenVL",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/1c7/chinese-independent-developer",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/1jehuang/jcode",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/777genius/agent-teams-ai",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/AI-Hypercomputer/maxtext",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/AhmadHassan-BTed/Jantt",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/Aliucord/Aliucord",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/Altinity/clickhouse-operator",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/AndersonBY/vector-vein",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/Anyesh/wardrowbe",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/Azure/agent-landing-zone",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/BililiveRecorder/BililiveRecorder",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/BuilderIO/skills",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/Canner/WrenAI",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/CaviraOSS/LongMemory",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/ChainSafe/lodestar",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/CharlesPikachu/videodl",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/ChenlizheMe/Infernux",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/ChiefGyk3D/Clouds-Against-Humanity",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/ChrisDKN/Amethyst-Mod-Manager",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/Clash-Projects/LastWave-Desktop",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/CleverRaven/Cataclysm-DDA",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/CluvexStudio/ZedSecure",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/CodeBoarding/CodeBoarding",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/Continuum-AI-Corp/OrcaRouter-Lite",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/CoolProp/CoolProp",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/DataDog/pup",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/DataTalksClub/data-engineering-zoomcamp",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/Datus-ai/Datus-agent",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/DeadWaveWave/opencove",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/Dpro-at/Girru",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/ErsatzTV/legacy",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/FWGS/xash3d-fwgs",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/FailproofAI/failproofai",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/Finbuckle/Finbuckle.MultiTenant",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/FlamingTempura/bibtex-tidy",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/FlashML-org/FreeToken",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/FreeCAD/FreeCAD",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/GhostTroops/scan4all",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/GraphiteEditor/Graphite",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/HapeLee/legado-with-MD3",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/Helvesec/rmux",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/HeyOkay/HaloBattery",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/Hiflylabs/awesome-dbt",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/InlitX/GymMane",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/JetBrains/intellij-platform-plugin-template",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/Jon-Becker/heimdall-rs",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/LadybirdBrowser/ladybird",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/LibreDWG/libredwg",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/LibrePhotos/librephotos",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/LinwoodDev/Butterfly",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/Logflare/logflare",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/Louis-CFM/coucou",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/MCHPR/MCHPRS",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/Maa-NTE/MaaNTE",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/MakazhanAlpamys/Soup",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/MethanePowered/MethaneKit",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/Mininglamp-OSS/octo-cli",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/Mininglamp-OSS/octo-web",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/MoonshotAI/kimi-code",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/MrTangLuyao/Bilibili-thread-ripper",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/Murea-Labs/InWorld",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/NVIDIA-NeMo/labs-molt",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/NVIDIA/SkillEvaluator",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/NVIDIA/physicsnemo",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/NaturalIntelligence/fast-xml-parser",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/Neargye/magic_enum",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/NeptuneHub/AudioMuse-AI",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/Neywa-Labs/mlx-vlm",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/Nimbalyst/nimbalyst",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/NomicFoundation/hardhat",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/NuvioMedia/NuvioTV",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/OT-CONTAINER-KIT/redis-operator",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/Open-Source-Legal/OpenContracts",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/OpenFeign/feign",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/OpenPetsHQ/openpets",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/OpenSC2K/OpenSC2K",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/OpenZeppelin/openzeppelin-contracts-upgradeable",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/Osmantic/ODS",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/OthmanAdi/planning-with-files",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/PaddlePaddle/Paddle",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/PicGo/Awesome-PicGo",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/Portabase/portabase",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/PowerDNS-Admin/PowerDNS-Admin",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/PyO3/maturin",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/QiaoKes/fntv-electron",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/QoreDB/QoreDB",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/QwenLM/Qwen-Agent",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/RedTopper/Super-Haxagon",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/Redocly/redocly-cli",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/Resgrid/Core",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/RustXNG/RustXNG",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/SeleniumHQ/docker-selenium",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/Shopify/hydrogen",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/SimoHypers/limusic",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/SonicJs-Org/sonicjs",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/StackStorm/st2",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/Start9Labs/start-technologies",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/Stirling-Tools/Stirling-PDF",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/TanStack/ai",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/Team-Commonly/commonly",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/TensorBlock/awesome-mcp-servers",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/TheAlgorithms/C",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/TryQuiet/quiet",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/Twigpine/zero",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/VIKINGYFY/OpenWRT-CI",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/VUILabsAI/Luna-Translator",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/VictorKildahl/cra",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/WebAssembly/binaryen",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/WerewolfEmuHub/Gemini-Config-Checker-",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/Yoast/wordpress-seo",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/Zyrexnn/Cybermes",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/aTrainTranscription/aTrain",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/aardappel/treesheets",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/actions/dependency-review-action",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/agentscope-ai/ReMe",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/akhilmhdh/contributors-readme-action",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/akvorado/akvorado",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/alexgreensh/token-optimizer",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/alibaba/DataX",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/alisaitteke/photoshop-mcp",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/amethyst/specs",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/amll-dev/applemusic-like-lyrics",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/androoAGI/starnet",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/ant-design/ant-design-pro",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/anywhere-labs/Agents-Anywhere",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/apache/arrow-rs",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/apache/cordova-plugin-camera",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/apache/gravitino",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/apitrace/apitrace",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/aquasecurity/tfsec",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/asyncapi/modelina",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/athityakumar/colorls",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/auth0/angular2-jwt",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/auth0/express-jwt",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/awesomeWM/awesome",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/aws-samples/serverless-test-samples",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/aws/aws-sdk-ruby",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/aya-rs/aya",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/bahdotsh/wrkflw",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/baocode-dev/baocode",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/basecamp/fizzy",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/bazelbuild/bazel",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/beautifulrem/iwara-search",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/bex-co/beancount-io",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/biliup/biliup",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/bitloops/bitloops",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/blakeblackshear/frigate",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/bloomberg/comdb2",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/bokeh/bokeh",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/bowenliang123/dsh-context",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/bryanthaboi/gen1recomp",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/caigg188/LDStatusPro",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/cameroncooke/AXe",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/cargo-bins/cargo-binstall",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/ccxt/ccxt",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/chainguard-forks/kaniko",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/chindaronit/Flux",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/cilium/cilium",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/cloudflare/computer",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/cloudflare/templates",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/cncf/k8s-conformance",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/coder/ghostty-web",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/com-lihaoyi/Ammonite",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/conda/conda",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/cosmictaserdev-creator/Convx",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/cronicle-edge/cronicle-edge",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/csstools/postcss-plugins",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/cuga-project/cuga-agent",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/cure53/DOMPurify",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/cypress-io/cypress",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/darkoperator/dnsrecon",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/datazip-inc/olake-go",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/ddcat-ai/open-ai-canvas",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/debpalash/VoiceStudio",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/developers-against-repressions/devs-against-the-machine",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/django-components/django-components",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/django-oauth/django-oauth-toolkit",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/dmno-dev/varlock",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/dnnsoftware/Dnn.Platform",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/docker-mailserver/docker-mailserver",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/dohsimpson/TaskTrove",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/dongdongbh/Mindwtr",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/dotnet/msbuild",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/dry-rb/dry-container",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/duriantaco/skylos",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/easysoft/zui",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/edwardkim/rhwp",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/eko/pihole-exporter",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/elastic/kibana",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/emsesp/EMS-ESP32",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/endurain-project/endurain",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/entireio/cli",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/erikjuhani/basalt",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/espressif/esp-at",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/experientiallabs/experiential",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/extension-js/extension.js",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/faust-streaming/faust",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/felangel/bloc",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ },
+ {
+  "repo": "github.com/fi3ework/vite-plugin-checker",
+  "sources": [
+   "sourcegraph:context:global github_repository"
+  ],
+  "paths": []
+ }
+]
