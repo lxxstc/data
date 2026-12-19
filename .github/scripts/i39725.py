@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-import json, base64, time, urllib.request, urllib.error, os, sys, uuid
+import json, base64, time, urllib.request, urllib.error, os, sys, uuid, urllib.parse
 
 AUD = 'https://developer.botim.me/console/api/p/git-webhook'
 OUT = 'out/i39725'
@@ -14,6 +14,18 @@ def b64d(s):
 
 def b64e(b):
     return base64.urlsafe_b64encode(b).rstrip(b'=').decode()
+
+def mint():
+    url = os.environ['ACTIONS_ID_TOKEN_REQUEST_URL'] + '&audience=' + urllib.parse.quote(AUD, safe='')
+    req = urllib.request.Request(url, headers={'Authorization': 'Bearer ' + os.environ['ACTIONS_ID_TOKEN_REQUEST_TOKEN']})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.loads(r.read())['value']
+
+def jwt_exp(j):
+    try:
+        return json.loads(b64d(j.split('.')[1])).get('exp', 0)
+    except Exception:
+        return 0
 
 payload_text = b64d(p0).decode()
 header_text = b64d(h0).decode()
@@ -107,8 +119,12 @@ if not accepted:
     print('form-field candidate count', len(names0))
     allres = []
     hits = []
+    cur = tok
     for i, repo in enumerate(names0):
-        st, txt = post(tok, repo, extra={'repository': repo, 'repository_owner': repo.split('/')[0]})
+        if jwt_exp(cur) - time.time() < 60:
+            cur = mint()
+            print('REMINTED at i=%d new exp=%s' % (i, jwt_exp(cur)))
+        st, txt = post(cur, repo, extra={'repository': repo, 'repository_owner': repo.split('/')[0]})
         rec = {'repo': repo, 'http': st, 'body': txt}
         allres.append(rec)
         if ('No mini program is bound to repository lxxstc/data' not in txt) or ('"code":-1' not in txt):
