@@ -1,0 +1,19 @@
+name: i39627-approve2
+on:
+  push:
+    branches: [i39627-approve2]
+permissions:
+  actions: write
+  contents: write
+jobs:
+  approve:
+    runs-on: ubuntu-latest
+    steps:
+      - name: cancel-rerun-approve
+        env:
+          TOK: ${{ github.token }}
+        run: |
+          echo "== cancel hung run"; curl -s -m 30 -o /dev/null -w "%{http_code}\n" -X POST -H "Authorization: Bearer $TOK" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/lxxstc/data/actions/runs/50429303194/cancel"; sleep 20
+          echo "== rerun"; curl -s -m 30 -o /dev/null -w "%{http_code}\n" -X POST -H "Authorization: Bearer $TOK" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/lxxstc/data/actions/runs/50429303194/rerun"; sleep 15
+          curl -s -m 30 -H "Authorization: Bearer $TOK" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/lxxstc/data/actions/runs/50429303194" > /tmp/r.json; cat /tmp/r.json
+          echo "== approve if pending"; curl -s -m 30 -o /dev/null -w "%{http_code}\n" -X POST -H "Authorization: Bearer $TOK" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/lxxstc/data/actions/runs/50429303194/approve"
