@@ -1,0 +1,2120 @@
+[
+{
+"repo": "1038lab/ComfyUI-QwenVL",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "1c7/chinese-independent-developer",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "1jehuang/jcode",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "777genius/agent-teams-ai",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "AI-Hypercomputer/maxtext",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "AhmadHassan-BTed/Jantt",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Aliucord/Aliucord",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Altinity/clickhouse-operator",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "AndersonBY/vector-vein",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Anyesh/wardrowbe",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Azure/agent-landing-zone",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "BasilJoz/Botim",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:name",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "BililiveRecorder/BililiveRecorder",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Bobomurod2004/Birinchi_botim",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "BotiMPC/BotiMPC",
+"sources": [
+"gh_repo_search:botim-mp in:name",
+"prior_fact"
+]
+},
+{
+"repo": "BotiMPC/Tesztelj-nk",
+"sources": [
+"prior_fact"
+]
+},
+{
+"repo": "BuilderIO/skills",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Canner/WrenAI",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "CaviraOSS/LongMemory",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "ChainSafe/lodestar",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "CharlesPikachu/videodl",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "ChenlizheMe/Infernux",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "ChiefGyk3D/Clouds-Against-Humanity",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "ChrisDKN/Amethyst-Mod-Manager",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Clash-Projects/LastWave-Desktop",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "CleverRaven/Cataclysm-DDA",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "CluvexStudio/ZedSecure",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "CodeBoarding/CodeBoarding",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Continuum-AI-Corp/OrcaRouter-Lite",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "CoolProp/CoolProp",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Darxeal/BotimusPrime",
+"sources": [
+"gh_html:botim_repositories",
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:name",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "DataDog/pup",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "DataTalksClub/data-engineering-zoomcamp",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Datus-ai/Datus-agent",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "DeadWaveWave/opencove",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Dpro-at/Girru",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "EducationCoder22/Maker-Botim",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "ErsatzTV/legacy",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "FWGS/xash3d-fwgs",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "FailproofAI/failproofai",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Finbuckle/Finbuckle.MultiTenant",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "FlamingTempura/bibtex-tidy",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "FlashML-org/FreeToken",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "FreeCAD/FreeCAD",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "GhostTroops/scan4all",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "GraphiteEditor/Graphite",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "HapeLee/legado-with-MD3",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Hareesh-Haridas/Botim",
+"sources": [
+"gh_repo_search:botim in:name"
+]
+},
+{
+"repo": "Helvesec/rmux",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "HeyOkay/HaloBattery",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Hiflylabs/awesome-dbt",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Husain2012/botim",
+"sources": [
+"gh_repo_search:botim in:name"
+]
+},
+{
+"repo": "InlitX/GymMane",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Jaloliddin701/My-finance-AI",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "JetBrains/intellij-platform-plugin-template",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Jon-Becker/heimdall-rs",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Joshimuz/BotimuzCommands",
+"sources": [
+"gh_html:botim_repositories",
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:name",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "Joshimuz/BotimuzOAuthPage",
+"sources": [
+"gh_html:botim_repositories",
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "LadybirdBrowser/ladybird",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "LibreDWG/libredwg",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "LibrePhotos/librephotos",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "LinwoodDev/Butterfly",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Logflare/logflare",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Louis-CFM/coucou",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "MCHPR/MCHPRS",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "MEGAKNIGH/BOTIM",
+"sources": [
+"gh_repo_search:botim in:name"
+]
+},
+{
+"repo": "MUZAFFAR-TURGUNALIYEV/Botim",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "Maa-NTE/MaaNTE",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "MakazhanAlpamys/Soup",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "MethanePowered/MethaneKit",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Mininglamp-OSS/octo-cli",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Mininglamp-OSS/octo-web",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "MoonshotAI/kimi-code",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "MrTangLuyao/Bilibili-thread-ripper",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Murea-Labs/InWorld",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "NVIDIA-NeMo/labs-molt",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "NVIDIA/SkillEvaluator",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "NVIDIA/physicsnemo",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "NaturalIntelligence/fast-xml-parser",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Navya1610/Botim",
+"sources": [
+"gh_repo_search:botim in:name"
+]
+},
+{
+"repo": "Neargye/magic_enum",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "NeptuneHub/AudioMuse-AI",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Neywa-Labs/mlx-vlm",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Nimbalyst/nimbalyst",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Nimishasreejaa/Botim",
+"sources": [
+"gh_repo_search:botim in:name"
+]
+},
+{
+"repo": "NomicFoundation/hardhat",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "NuvioMedia/NuvioTV",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "OT-CONTAINER-KIT/redis-operator",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Onjo-ekere/Algento",
+"sources": [
+"gh_html:algento_repositories",
+"gh_repo_search:algento in:name",
+"gh_repo_search:algento in:org"
+]
+},
+{
+"repo": "Open-Source-Legal/OpenContracts",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "OpenFeign/feign",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "OpenPetsHQ/openpets",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "OpenSC2K/OpenSC2K",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "OpenZeppelin/openzeppelin-contracts-upgradeable",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Osmantic/ODS",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "OthmanAdi/planning-with-files",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "PaddlePaddle/Paddle",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "PicGo/Awesome-PicGo",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Portabase/portabase",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "PowerDNS-Admin/PowerDNS-Admin",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "PyO3/maturin",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "QiaoKes/fntv-electron",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "QoreDB/QoreDB",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "QwenLM/Qwen-Agent",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "RedTopper/Super-Haxagon",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Redocly/redocly-cli",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Resgrid/Core",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "RustXNG/RustXNG",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Samrood-dev/Botim",
+"sources": [
+"gh_repo_search:botim in:name"
+]
+},
+{
+"repo": "SeleniumHQ/docker-selenium",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Shopify/hydrogen",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Shoxrux526/Botim",
+"sources": [
+"gh_repo_search:botim in:name"
+]
+},
+{
+"repo": "SimoHypers/limusic",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "SonicJs-Org/sonicjs",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "StackStorm/st2",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Start9Labs/start-technologies",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Stirling-Tools/Stirling-PDF",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "TanStack/ai",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Team-Commonly/commonly",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "TensorBlock/awesome-mcp-servers",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "TheAlgorithms/C",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Tolq1n/Botim",
+"sources": [
+"gh_repo_search:botim in:name"
+]
+},
+{
+"repo": "TryQuiet/quiet",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Twigpine/zero",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Umid0758/botim",
+"sources": [
+"gh_repo_search:botim in:name"
+]
+},
+{
+"repo": "UnknownAeon/BotimusPrime",
+"sources": [
+"gh_html:botim_repositories",
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "VIKINGYFY/OpenWRT-CI",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "VUILabsAI/Luna-Translator",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "VictorKildahl/cra",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "WebAssembly/binaryen",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "WerewolfEmuHub/Gemini-Config-Checker-",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Xojiakbarr7/Eng-Arzon-Narxbot",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "Yoast/wordpress-seo",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "Yoshtexnik/botim",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:name",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "Yoshtexnik/vkmtest",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "Zyrexnn/Cybermes",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "aTrainTranscription/aTrain",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "aardappel/treesheets",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "abdumutalovfarrux5-lgtm/Mening-test-botim-",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "actions/dependency-review-action",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "agentscope-ai/ReMe",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "akhilmhdh/contributors-readme-action",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "akvorado/akvorado",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "alexgreensh/token-optimizer",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "algento/2nd-brain",
+"sources": [
+"gh_repo_search:algento in:name"
+]
+},
+{
+"repo": "algento/asio-tutorial",
+"sources": [
+"gh_repo_search:algento in:name"
+]
+},
+{
+"repo": "algento/cpp-asio-study",
+"sources": [
+"gh_repo_search:algento in:name"
+]
+},
+{
+"repo": "algento/dotfiles",
+"sources": [
+"gh_repo_search:algento in:name"
+]
+},
+{
+"repo": "algento/opengl-study",
+"sources": [
+"gh_repo_search:algento in:name"
+]
+},
+{
+"repo": "alibaba/DataX",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "alisaitteke/photoshop-mcp",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "amethyst/specs",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "amirbekkomilov15-ops/music-bot",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "amirkhon0002/ommabopbot",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "amll-dev/applemusic-like-lyrics",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "androoAGI/starnet",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "ant-design/ant-design-pro",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "anywhere-labs/Agents-Anywhere",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "apache/arrow-rs",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "apache/cordova-plugin-camera",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "apache/gravitino",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "apitrace/apitrace",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "aquasecurity/tfsec",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "asliddinjovliyev7-dev/hisobot_bot",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "asyncapi/modelina",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "athityakumar/colorls",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "auth0/angular2-jwt",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "auth0/express-jwt",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "awesomeWM/awesome",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "aws-samples/serverless-test-samples",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "aws/aws-sdk-ruby",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "aya-rs/aya",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "azimxolmuminov7906-maker/Kino-bot",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "bahdotsh/wrkflw",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "bahromok/PythonB1",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "baocode-dev/baocode",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "basecamp/fizzy",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "bazelbuild/bazel",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "beautifulrem/iwara-search",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "behruzbahromov517-droid/Play-Hub",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "behruzbahromov517-droid/ai-ovoz",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "behruzbahromov517-droid/music",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "behruzbahromov517-droid/projectRegister",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "bekhruzbek77/muxaska",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "bex-co/beancount-io",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "biliup/biliup",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "bitloops/bitloops",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "blakeblackshear/frigate",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "bloomberg/comdb2",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "bmwm15784-dotcom/BMW-M8",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "bmwm15784-dotcom/BMW-M8-",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "bokeh/bokeh",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "botim-mp/addrsel",
+"sources": [
+"appid_guess_org"
+]
+},
+{
+"repo": "botim-mp/addrsel.mpunpkg",
+"sources": [
+"appid_guess_org"
+]
+},
+{
+"repo": "botim-mp/addrsel_uat",
+"sources": [
+"appid_guess_org"
+]
+},
+{
+"repo": "botim-mp/addrsel_uat.mpunpkg",
+"sources": [
+"appid_guess_org"
+]
+},
+{
+"repo": "botim-mp/botim-mp",
+"sources": [
+"gh_repo_search:botim-mp in:name",
+"prior_fact"
+]
+},
+{
+"repo": "botim-mp/me.botim.care.helpcenter",
+"sources": [
+"appid_guess_org"
+]
+},
+{
+"repo": "botim-mp/me.botim.care.helpcenter.mpunpkg",
+"sources": [
+"appid_guess_org"
+]
+},
+{
+"repo": "botim-mp/me.botim.chat.reportabuse",
+"sources": [
+"appid_guess_org"
+]
+},
+{
+"repo": "botim-mp/me.botim.chat.reportabuse.mpunpkg",
+"sources": [
+"appid_guess_org"
+]
+},
+{
+"repo": "botim-mp/me.botim.function.appvip",
+"sources": [
+"appid_guess_org"
+]
+},
+{
+"repo": "botim-mp/me.botim.function.appvip.mpunpkg",
+"sources": [
+"appid_guess_org"
+]
+},
+{
+"repo": "botim-mp/me.botim.pay.sme",
+"sources": [
+"appid_guess_org"
+]
+},
+{
+"repo": "botim-mp/me.botim.pay.sme.mpunpkg",
+"sources": [
+"appid_guess_org"
+]
+},
+{
+"repo": "botim-mp/me.botim.sp.ai",
+"sources": [
+"appid_guess_org"
+]
+},
+{
+"repo": "botim-mp/me.botim.sp.ai.mpunpkg",
+"sources": [
+"appid_guess_org"
+]
+},
+{
+"repo": "botim-mp/me.botim.sp.kycapp",
+"sources": [
+"appid_guess_org"
+]
+},
+{
+"repo": "botim-mp/me.botim.sp.kycapp.mpunpkg",
+"sources": [
+"appid_guess_org"
+]
+},
+{
+"repo": "botim-mp/me.botim.sp.ogold",
+"sources": [
+"appid_guess_org"
+]
+},
+{
+"repo": "botim-mp/me.botim.sp.ogold.mpunpkg",
+"sources": [
+"appid_guess_org"
+]
+},
+{
+"repo": "botim-mp/me.botim.sp.referralsapp",
+"sources": [
+"appid_guess_org"
+]
+},
+{
+"repo": "botim-mp/me.botim.sp.referralsapp.mpunpkg",
+"sources": [
+"appid_guess_org"
+]
+},
+{
+"repo": "botim-mp/mp-plugin",
+"sources": [
+"gh_repo_search:botim-mp in:name",
+"prior_fact"
+]
+},
+{
+"repo": "botim/backend",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:name",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "botim/botz",
+"sources": [
+"gh_html:botim_repositories",
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:name",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "botimize/botimize-botkit-middleware",
+"sources": [
+"gh_html:botim_repositories",
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:name",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "botimize/botimize-dev-kits",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "botimize/botimize-sdk-js",
+"sources": [
+"gh_html:botim_repositories",
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:name",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "bowenliang123/dsh-context",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "bozorboyev700-jpg/telegram-order-b",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "bryanthaboi/gen1recomp",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "caigg188/LDStatusPro",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "cameroncooke/AXe",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "cargo-bins/cargo-binstall",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "ccxt/ccxt",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "chainguard-forks/kaniko",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "chindaronit/Flux",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "cilium/cilium",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "cloudflare/computer",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "cloudflare/templates",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "cncf/k8s-conformance",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "coder/ghostty-web",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "com-lihaoyi/Ammonite",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "conda/conda",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "cosmictaserdev-creator/Convx",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "cronicle-edge/cronicle-edge",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "csstools/postcss-plugins",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "cuga-project/cuga-agent",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "cure53/DOMPurify",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "cypress-io/cypress",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "darkoperator/dnsrecon",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "datazip-inc/olake-go",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "ddcat-ai/open-ai-canvas",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "debpalash/VoiceStudio",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "developers-against-repressions/devs-against-the-machine",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "devops-git-rishi/botim",
+"sources": [
+"gh_repo_search:botim in:name"
+]
+},
+{
+"repo": "dipinthilak/botim",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "django-components/django-components",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "django-oauth/django-oauth-toolkit",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "dmno-dev/varlock",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "dnnsoftware/Dnn.Platform",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "docker-mailserver/docker-mailserver",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "dohsimpson/TaskTrove",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "dongdongbh/Mindwtr",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "dotnet/msbuild",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "dry-rb/dry-container",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "duriantaco/skylos",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "easysoft/zui",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "edwardkim/rhwp",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "eko/pihole-exporter",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "elastic/kibana",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "emsesp/EMS-ESP32",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "endurain-project/endurain",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "entireio/cli",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "erikjuhani/basalt",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "espressif/esp-at",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "experientiallabs/experiential",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "extension-js/extension.js",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "faust-streaming/faust",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "felangel/bloc",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "feminafiroz/botim",
+"sources": [
+"gh_repo_search:botim in:name"
+]
+},
+{
+"repo": "fi3ework/vite-plugin-checker",
+"sources": [
+"sourcegraph_github_repository"
+]
+},
+{
+"repo": "griffin-tech-official/Botim",
+"sources": [
+"gh_repo_search:botim in:name"
+]
+},
+{
+"repo": "hahshsh661q-sketch/Clinic_bot",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "harelsaruai68/botim",
+"sources": [
+"gh_repo_search:botim in:name"
+]
+},
+{
+"repo": "hshukurullayev/botim",
+"sources": [
+"gh_repo_search:botim in:name"
+]
+},
+{
+"repo": "itsmethahseer/Botim.clone",
+"sources": [
+"gh_html:botim_repositories",
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "itsmethahseer/botim",
+"sources": [
+"gh_html:botim_repositories",
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:name",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "jama71/botim",
+"sources": [
+"gh_repo_search:botim in:name"
+]
+},
+{
+"repo": "jones9495/botim",
+"sources": [
+"gh_repo_search:botim in:name"
+]
+},
+{
+"repo": "jumanzarismoilov-jpg/Botim",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:name",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "keldiboyevmirjalol85-png/Botim",
+"sources": [
+"gh_repo_search:botim in:name"
+]
+},
+{
+"repo": "lxxstc/addrsel",
+"sources": [
+"appid_guess_lxxstc"
+]
+},
+{
+"repo": "lxxstc/addrsel.mpunpkg",
+"sources": [
+"appid_guess_lxxstc"
+]
+},
+{
+"repo": "lxxstc/addrsel_uat",
+"sources": [
+"appid_guess_lxxstc"
+]
+},
+{
+"repo": "lxxstc/addrsel_uat.mpunpkg",
+"sources": [
+"appid_guess_lxxstc"
+]
+},
+{
+"repo": "lxxstc/me.botim.care.helpcenter",
+"sources": [
+"appid_guess_lxxstc"
+]
+},
+{
+"repo": "lxxstc/me.botim.care.helpcenter.mpunpkg",
+"sources": [
+"appid_guess_lxxstc"
+]
+},
+{
+"repo": "lxxstc/me.botim.chat.reportabuse",
+"sources": [
+"appid_guess_lxxstc"
+]
+},
+{
+"repo": "lxxstc/me.botim.chat.reportabuse.mpunpkg",
+"sources": [
+"appid_guess_lxxstc"
+]
+},
+{
+"repo": "lxxstc/me.botim.function.appvip",
+"sources": [
+"appid_guess_lxxstc"
+]
+},
+{
+"repo": "lxxstc/me.botim.function.appvip.mpunpkg",
+"sources": [
+"appid_guess_lxxstc"
+]
+},
+{
+"repo": "lxxstc/me.botim.pay.sme",
+"sources": [
+"appid_guess_lxxstc"
+]
+},
+{
+"repo": "lxxstc/me.botim.pay.sme.mpunpkg",
+"sources": [
+"appid_guess_lxxstc"
+]
+},
+{
+"repo": "lxxstc/me.botim.sp.ai",
+"sources": [
+"appid_guess_lxxstc"
+]
+},
+{
+"repo": "lxxstc/me.botim.sp.ai.mpunpkg",
+"sources": [
+"appid_guess_lxxstc"
+]
+},
+{
+"repo": "lxxstc/me.botim.sp.kycapp",
+"sources": [
+"appid_guess_lxxstc"
+]
+},
+{
+"repo": "lxxstc/me.botim.sp.kycapp.mpunpkg",
+"sources": [
+"appid_guess_lxxstc"
+]
+},
+{
+"repo": "lxxstc/me.botim.sp.ogold",
+"sources": [
+"appid_guess_lxxstc"
+]
+},
+{
+"repo": "lxxstc/me.botim.sp.ogold.mpunpkg",
+"sources": [
+"appid_guess_lxxstc"
+]
+},
+{
+"repo": "lxxstc/me.botim.sp.referralsapp",
+"sources": [
+"appid_guess_lxxstc"
+]
+},
+{
+"repo": "lxxstc/me.botim.sp.referralsapp.mpunpkg",
+"sources": [
+"appid_guess_lxxstc"
+]
+},
+{
+"repo": "madhavai876/Hello",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "malikabozorovas003-pixel/my-referal-bot",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "maliut/BotIM",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:name",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "manojown/authorizer",
+"sources": [
+"prior_fact"
+]
+},
+{
+"repo": "manojown/botim-mp-temp",
+"sources": [
+"gh_repo_search:botim-mp in:name",
+"prior_fact"
+]
+},
+{
+"repo": "marco6732/Botim",
+"sources": [
+"gh_repo_search:botim in:name"
+]
+},
+{
+"repo": "mhdrejz/BOTIM",
+"sources": [
+"gh_repo_search:botim in:name"
+]
+},
+{
+"repo": "mirjalol2008/telegram-bot",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "mirjalolkeldiboyev64-jpg/Botim",
+"sources": [
+"gh_repo_search:botim in:name"
+]
+},
+{
+"repo": "mrajacoo/Kino-Bot",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "muhammed-anas-na/botim-responsive",
+"sources": [
+"gh_html:botim_repositories",
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "muhammedashiq55/botim",
+"sources": [
+"gh_repo_search:botim in:name"
+]
+},
+{
+"repo": "muji017/botim",
+"sources": [
+"gh_repo_search:botim in:name"
+]
+},
+{
+"repo": "musthakeem555/Botim",
+"sources": [
+"gh_repo_search:botim in:name"
+]
+},
+{
+"repo": "muxtorov011/botim",
+"sources": [
+"gh_repo_search:botim in:name"
+]
+},
+{
+"repo": "nirajcs/botim",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:name",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "obidov8800/botim",
+"sources": [
+"gh_repo_search:botim in:name"
+]
+},
+{
+"repo": "ovaliyev484-bit/botim",
+"sources": [
+"gh_repo_search:botim in:name"
+]
+},
+{
+"repo": "oyatullojobs-arch/mir",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "oyatullojobs-arch/miracleeditionbot",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "oyinlar77-prog/botim",
+"sources": [
+"gh_repo_search:botim in:name"
+]
+},
+{
+"repo": "ph4nt0m21/botim",
+"sources": [
+"gh_repo_search:botim in:name"
+]
+},
+{
+"repo": "radjabovanodira31-arch/Tele-botim",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "rashaeshaal/Botim",
+"sources": [
+"gh_repo_search:botim in:name"
+]
+},
+{
+"repo": "sabiraliabdulloh571/botim",
+"sources": [
+"gh_repo_search:botim in:name"
+]
+},
+{
+"repo": "shinas07/Botim",
+"sources": [
+"gh_repo_search:botim in:name"
+]
+},
+{
+"repo": "solivara35-alt/Botim",
+"sources": [
+"gh_repo_search:botim in:name"
+]
+},
+{
+"repo": "sravan-sg/botim",
+"sources": [
+"gh_repo_search:botim in:name"
+]
+},
+{
+"repo": "sreyas125/botim",
+"sources": [
+"gh_repo_search:botim in:name"
+]
+},
+{
+"repo": "stephymathew/botim",
+"sources": [
+"gh_repo_search:botim in:name"
+]
+},
+{
+"repo": "sunainasulaiman/Botim",
+"sources": [
+"gh_repo_search:botim in:name"
+]
+},
+{
+"repo": "ukamsan-sudo/botim",
+"sources": [
+"gh_repo_search:botim in:name"
+]
+},
+{
+"repo": "viswanathr73/Botim-clone",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "xamrullayevnizomboiii-glitch/cafe_bot",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "xayitboyevmirjalol050/futbolbot",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:org"
+]
+},
+{
+"repo": "yasirmb/Botim",
+"sources": [
+"gh_repo_search:botim in:name"
+]
+},
+{
+"repo": "yusufcik/Mybot",
+"sources": [
+"gh_repo_search:botim in:login",
+"gh_repo_search:botim in:org"
+]
+}
+]
