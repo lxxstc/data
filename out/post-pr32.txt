@@ -1,0 +1,3 @@
+{"code":-1,"message":"No mini program is bound to repository lxxstc/data","data":null}
+HTTP=200
+HEAD=i39627-head2 BASE=me.botim.sp.kycapp EVENT=pull_request REF=refs/pull/32/merge PR=32
